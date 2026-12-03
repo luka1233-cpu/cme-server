@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T13:50:07.771536+00:00",
+  "generatedAt": "2026-12-03T09:52:27.580181+00:00",
   "source": "FMP Economic Calendar (auto)",
   "model": "V1 — category weighted, signal: -1/0/+1",
   "currencies": {
@@ -41,7 +41,7 @@
           ],
           "freshness": {
             "event_date": "2026-11-25",
-            "age_days": 7,
+            "age_days": 8,
             "indicator": "GDP Growth Rate QoQ (Q3)"
           }
         },
@@ -105,7 +105,7 @@
           ],
           "freshness": {
             "event_date": "2026-10-14",
-            "age_days": 49,
+            "age_days": 50,
             "indicator": "Inflation Rate YoY (Sep)"
           }
         },
@@ -143,7 +143,7 @@
               "ind_weight": 0.3,
               "actual": 76.0,
               "forecast": 80.0,
-              "previous": 86.0,
+              "previous": 67.0,
               "surprise_diff": -0.05,
               "event_name": "ADP Employment Change (Nov)",
               "release_date": "2026-12-02",
@@ -201,7 +201,7 @@
           ],
           "freshness": {
             "event_date": "2026-11-06",
-            "age_days": 26,
+            "age_days": 27,
             "indicator": "Non Farm Payrolls (Oct)"
           }
         },
@@ -237,11 +237,11 @@
               "signal": "neutral",
               "signal_value": 0.0,
               "ind_weight": 0.9,
-              "actual": 0.5,
-              "forecast": 0.5,
-              "previous": 0.5,
-              "surprise_diff": 0.0,
-              "event_name": "Durable Goods Orders Ex Transp MoM (Oct)",
+              "actual": 0.2,
+              "forecast": 0.6,
+              "previous": 2.0,
+              "surprise_diff": -0.4,
+              "event_name": "Durable Goods Orders MoM (Oct)",
               "release_date": "2026-11-25",
               "impact": "high",
               "score": 0
@@ -249,7 +249,7 @@
           ],
           "freshness": {
             "event_date": "2026-11-17",
-            "age_days": 15,
+            "age_days": 16,
             "indicator": "Industrial Production MoM (Oct)"
           }
         },
@@ -281,7 +281,7 @@
           ],
           "freshness": {
             "event_date": "2026-12-01",
-            "age_days": 1,
+            "age_days": 2,
             "indicator": "ISM Manufacturing PMI (Nov)"
           }
         },
@@ -329,7 +329,7 @@
           ],
           "freshness": {
             "event_date": "2026-11-04",
-            "age_days": 28,
+            "age_days": 29,
             "indicator": "ISM Services PMI (Oct)"
           }
         },
@@ -361,7 +361,7 @@
           ],
           "freshness": {
             "event_date": "2026-11-17",
-            "age_days": 15,
+            "age_days": 16,
             "indicator": "Retail Sales MoM (Oct)"
           }
         },
@@ -409,7 +409,7 @@
           ],
           "freshness": {
             "event_date": "2026-10-28",
-            "age_days": 35,
+            "age_days": 36,
             "indicator": "Fed Interest Rate Decision"
           }
         },
@@ -457,7 +457,7 @@
           ],
           "freshness": {
             "event_date": "2026-11-13",
-            "age_days": 19,
+            "age_days": 20,
             "indicator": "Producer Price Index YoY (Oct)"
           }
         },
@@ -521,7 +521,7 @@
           ],
           "freshness": {
             "event_date": "2026-11-24",
-            "age_days": 8,
+            "age_days": 9,
             "indicator": "CB Consumer Confidence (Nov)"
           }
         },
@@ -553,16 +553,16 @@
           ],
           "freshness": {
             "event_date": "2026-08-28",
-            "age_days": 96,
+            "age_days": 97,
             "indicator": "USD FED_SPEECH — Manual Override (Speech: Hawkish, jak)"
           }
         }
       ],
       "freshness": {
-        "avg_age_days": 27.2,
-        "weighted_avg_age": 23.8,
-        "min_age_days": 1,
-        "max_age_days": 96
+        "avg_age_days": 28.2,
+        "weighted_avg_age": 24.8,
+        "min_age_days": 2,
+        "max_age_days": 97
       },
       "factors": {
         "GDP": {
@@ -654,7 +654,7 @@
           "ind_weight": 0.3,
           "actual": 76.0,
           "forecast": 80.0,
-          "previous": 86.0,
+          "previous": 67.0,
           "surprise_diff": -0.05,
           "event_name": "ADP Employment Change (Nov)",
           "release_date": "2026-12-02",
@@ -732,11 +732,11 @@
           "signal": "neutral",
           "signal_value": 0.0,
           "ind_weight": 0.9,
-          "actual": 0.5,
-          "forecast": 0.5,
-          "previous": 0.5,
-          "surprise_diff": 0.0,
-          "event_name": "Durable Goods Orders Ex Transp MoM (Oct)",
+          "actual": 0.2,
+          "forecast": 0.6,
+          "previous": 2.0,
+          "surprise_diff": -0.4,
+          "event_name": "Durable Goods Orders MoM (Oct)",
           "release_date": "2026-11-25",
           "impact": "high",
           "score": 0
@@ -937,7 +937,7 @@
     },
     "EUR": {
       "ccy": "EUR",
-      "heatmap": 39,
+      "heatmap": 40,
       "macro_score": -21,
       "bias": "wbear",
       "bull_count": 2,
@@ -973,7 +973,7 @@
           ],
           "freshness": {
             "event_date": "2026-12-01",
-            "age_days": 1,
+            "age_days": 2,
             "indicator": "GDP Growth Rate QoQ (Q3)"
           }
         },
@@ -1021,7 +1021,7 @@
           ],
           "freshness": {
             "event_date": "2026-12-01",
-            "age_days": 1,
+            "age_days": 2,
             "indicator": "Inflation Rate YoY (Nov)"
           }
         },
@@ -1069,7 +1069,7 @@
           ],
           "freshness": {
             "event_date": "2026-11-13",
-            "age_days": 19,
+            "age_days": 20,
             "indicator": "Employment Change QoQ (Q3)"
           }
         },
@@ -1101,7 +1101,7 @@
           ],
           "freshness": {
             "event_date": "2026-11-16",
-            "age_days": 16,
+            "age_days": 17,
             "indicator": "Industrial Production MoM (Sep)"
           }
         },
@@ -1133,7 +1133,7 @@
           ],
           "freshness": {
             "event_date": "2026-12-01",
-            "age_days": 1,
+            "age_days": 2,
             "indicator": "S&P Global Manufacturing PMI (Nov)"
           }
         },
@@ -1143,24 +1143,24 @@
           "weight_orig": 0.08,
           "weight_eff": 0.024,
           "signal": "neutral",
-          "signal_value": -0.044,
-          "score": -4,
+          "signal_value": 0.135,
+          "score": 13,
           "factors": [
             {
               "indicator": "PMI_SVC",
               "display_name": "PMI Services",
               "tooltip": "Services PMI (ISM) — above 50 = expansion",
-              "signal": "bearish",
-              "signal_value": -0.19,
+              "signal": "bullish",
+              "signal_value": 0.095,
               "ind_weight": 1.0,
-              "actual": 51.2,
-              "forecast": 51.8,
+              "actual": 51.4,
+              "forecast": 51.2,
               "previous": 51.4,
-              "surprise_diff": -0.6,
+              "surprise_diff": 0.2,
               "event_name": "S&P Global Services PMI (Nov)",
-              "release_date": "2026-11-23",
+              "release_date": "2026-12-03",
               "impact": "high",
-              "score": -19
+              "score": 10
             },
             {
               "indicator": "PMI_COMP",
@@ -1169,19 +1169,19 @@
               "signal": "bullish",
               "signal_value": 0.2,
               "ind_weight": 0.6,
-              "actual": 51.7,
-              "forecast": 51.9,
+              "actual": 51.9,
+              "forecast": 51.7,
               "previous": 51.7,
-              "surprise_diff": -0.2,
+              "surprise_diff": 0.2,
               "event_name": "S&P Global Composite PMI (Nov)",
-              "release_date": "2026-11-23",
+              "release_date": "2026-12-03",
               "impact": "medium",
               "score": 20
             }
           ],
           "freshness": {
-            "event_date": "2026-11-23",
-            "age_days": 9,
+            "event_date": "2026-12-03",
+            "age_days": 0,
             "indicator": "S&P Global Services PMI (Nov)"
           }
         },
@@ -1213,7 +1213,7 @@
           ],
           "freshness": {
             "event_date": "2026-11-30",
-            "age_days": 2,
+            "age_days": 3,
             "indicator": "Retail Sales MoM (Oct)"
           }
         },
@@ -1261,7 +1261,7 @@
           ],
           "freshness": {
             "event_date": "2026-10-29",
-            "age_days": 34,
+            "age_days": 35,
             "indicator": "Interest Rate Decision (Oct)"
           }
         },
@@ -1293,7 +1293,7 @@
           ],
           "freshness": {
             "event_date": "2026-11-30",
-            "age_days": 2,
+            "age_days": 3,
             "indicator": "Producer Price Index YoY (Oct)"
           }
         },
@@ -1303,24 +1303,24 @@
           "weight_orig": 0.03,
           "weight_eff": 0.009,
           "signal": "neutral",
-          "signal_value": -0.024,
-          "score": -2,
+          "signal_value": 0.023,
+          "score": 2,
           "factors": [
             {
               "indicator": "CONFIDENCE",
               "display_name": "Confidence",
               "tooltip": "Consumer or business confidence index",
-              "signal": "neutral",
-              "signal_value": 0.0,
+              "signal": "bullish",
+              "signal_value": 0.091,
               "ind_weight": 1.0,
-              "actual": 91.1,
-              "forecast": 91.5,
-              "previous": 91.7,
-              "surprise_diff": -0.4,
-              "event_name": "Business Confidence (Nov)",
+              "actual": 91.3,
+              "forecast": 90.8,
+              "previous": 90.3,
+              "surprise_diff": 0.5,
+              "event_name": "Consumer Confidence (Nov)",
               "release_date": "2026-11-30",
               "impact": "medium",
-              "score": 0
+              "score": 9
             },
             {
               "indicator": "SENTIMENT",
@@ -1329,13 +1329,13 @@
               "signal": "neutral",
               "signal_value": 0.0,
               "ind_weight": 0.9,
-              "actual": 89.4,
-              "forecast": 89.1,
-              "previous": 88.8,
-              "surprise_diff": 0.3,
-              "event_name": "Ifo Current Conditions (Nov)",
+              "actual": 90.6,
+              "forecast": 90.5,
+              "previous": 90.1,
+              "surprise_diff": 0.1,
+              "event_name": "Ifo Business Climate (Nov)",
               "release_date": "2026-11-24",
-              "impact": "medium",
+              "impact": "high",
               "score": 0
             },
             {
@@ -1357,16 +1357,16 @@
           ],
           "freshness": {
             "event_date": "2026-11-30",
-            "age_days": 2,
-            "indicator": "Business Confidence (Nov)"
+            "age_days": 3,
+            "indicator": "Consumer Confidence (Nov)"
           }
         }
       ],
       "freshness": {
         "avg_age_days": 8.7,
-        "weighted_avg_age": 9.4,
-        "min_age_days": 1,
-        "max_age_days": 34
+        "weighted_avg_age": 9.6,
+        "min_age_days": 0,
+        "max_age_days": 35
       },
       "factors": {
         "GDP": {
@@ -1485,17 +1485,17 @@
           "indicator": "PMI_SVC",
           "display_name": "PMI Services",
           "tooltip": "Services PMI (ISM) — above 50 = expansion",
-          "signal": "bearish",
-          "signal_value": -0.19,
+          "signal": "bullish",
+          "signal_value": 0.095,
           "ind_weight": 1.0,
-          "actual": 51.2,
-          "forecast": 51.8,
+          "actual": 51.4,
+          "forecast": 51.2,
           "previous": 51.4,
-          "surprise_diff": -0.6,
+          "surprise_diff": 0.2,
           "event_name": "S&P Global Services PMI (Nov)",
-          "release_date": "2026-11-23",
+          "release_date": "2026-12-03",
           "impact": "high",
-          "score": -19
+          "score": 10
         },
         "PMI_COMP": {
           "indicator": "PMI_COMP",
@@ -1504,12 +1504,12 @@
           "signal": "bullish",
           "signal_value": 0.2,
           "ind_weight": 0.6,
-          "actual": 51.7,
-          "forecast": 51.9,
+          "actual": 51.9,
+          "forecast": 51.7,
           "previous": 51.7,
-          "surprise_diff": -0.2,
+          "surprise_diff": 0.2,
           "event_name": "S&P Global Composite PMI (Nov)",
-          "release_date": "2026-11-23",
+          "release_date": "2026-12-03",
           "impact": "medium",
           "score": 20
         },
@@ -1581,17 +1581,17 @@
           "indicator": "CONFIDENCE",
           "display_name": "Confidence",
           "tooltip": "Consumer or business confidence index",
-          "signal": "neutral",
-          "signal_value": 0.0,
+          "signal": "bullish",
+          "signal_value": 0.091,
           "ind_weight": 1.0,
-          "actual": 91.1,
-          "forecast": 91.5,
-          "previous": 91.7,
-          "surprise_diff": -0.4,
-          "event_name": "Business Confidence (Nov)",
+          "actual": 91.3,
+          "forecast": 90.8,
+          "previous": 90.3,
+          "surprise_diff": 0.5,
+          "event_name": "Consumer Confidence (Nov)",
           "release_date": "2026-11-30",
           "impact": "medium",
-          "score": 0
+          "score": 9
         },
         "SENTIMENT": {
           "indicator": "SENTIMENT",
@@ -1600,13 +1600,13 @@
           "signal": "neutral",
           "signal_value": 0.0,
           "ind_weight": 0.9,
-          "actual": 89.4,
-          "forecast": 89.1,
-          "previous": 88.8,
-          "surprise_diff": 0.3,
-          "event_name": "Ifo Current Conditions (Nov)",
+          "actual": 90.6,
+          "forecast": 90.5,
+          "previous": 90.1,
+          "surprise_diff": 0.1,
+          "event_name": "Ifo Business Climate (Nov)",
           "release_date": "2026-11-24",
-          "impact": "medium",
+          "impact": "high",
           "score": 0
         },
         "CURRENT_ACCOUNT": {
@@ -1629,12 +1629,12 @@
     },
     "GBP": {
       "ccy": "GBP",
-      "heatmap": 64,
-      "macro_score": 28,
-      "bias": "wbull",
-      "bull_count": 4,
+      "heatmap": 66,
+      "macro_score": 32,
+      "bias": "bull",
+      "bull_count": 5,
       "bear_count": 1,
-      "neutral_count": 6,
+      "neutral_count": 5,
       "model_coverage": 1.0,
       "categories": [
         {
@@ -1665,7 +1665,7 @@
           ],
           "freshness": {
             "event_date": "2026-11-12",
-            "age_days": 20,
+            "age_days": 21,
             "indicator": "GDP Growth Rate QoQ (Q3)"
           }
         },
@@ -1701,11 +1701,11 @@
               "signal": "neutral",
               "signal_value": 0.0,
               "ind_weight": 0.8,
-              "actual": 0.3,
-              "forecast": 0.3,
-              "previous": 0.2,
+              "actual": 2.8,
+              "forecast": 2.8,
+              "previous": 2.8,
               "surprise_diff": 0.0,
-              "event_name": "Core Inflation Rate MoM (Oct)",
+              "event_name": "Core Inflation Rate YoY (Oct)",
               "release_date": "2026-11-18",
               "impact": "high",
               "score": 0
@@ -1713,7 +1713,7 @@
           ],
           "freshness": {
             "event_date": "2026-11-18",
-            "age_days": 14,
+            "age_days": 15,
             "indicator": "Inflation Rate YoY (Oct)"
           }
         },
@@ -1761,7 +1761,7 @@
           ],
           "freshness": {
             "event_date": "2026-11-17",
-            "age_days": 15,
+            "age_days": 16,
             "indicator": "Employment Change (Sep)"
           }
         },
@@ -1793,7 +1793,7 @@
           ],
           "freshness": {
             "event_date": "2026-11-12",
-            "age_days": 20,
+            "age_days": 21,
             "indicator": "Industrial Production MoM (Sep)"
           }
         },
@@ -1825,7 +1825,7 @@
           ],
           "freshness": {
             "event_date": "2026-12-01",
-            "age_days": 1,
+            "age_days": 2,
             "indicator": "S&P Global Manufacturing PMI (Nov)"
           }
         },
@@ -1833,47 +1833,47 @@
           "category": "PMI_SVC",
           "label": "PMI Services",
           "weight_orig": 0.08,
-          "weight_eff": 0.024,
-          "signal": "neutral",
-          "signal_value": -0.098,
-          "score": -10,
+          "weight_eff": 0.08,
+          "signal": "bullish",
+          "signal_value": 0.533,
+          "score": 53,
           "factors": [
             {
               "indicator": "PMI_SVC",
               "display_name": "PMI Services",
               "tooltip": "Services PMI (ISM) — above 50 = expansion",
-              "signal": "bearish",
-              "signal_value": -0.317,
+              "signal": "bullish",
+              "signal_value": 0.413,
               "ind_weight": 1.0,
-              "actual": 52.0,
-              "forecast": 53.0,
+              "actual": 53.3,
+              "forecast": 52.0,
               "previous": 52.8,
-              "surprise_diff": -1.0,
+              "surprise_diff": 1.3,
               "event_name": "S&P Global Services PMI (Nov)",
-              "release_date": "2026-11-23",
+              "release_date": "2026-12-03",
               "impact": "high",
-              "score": -32
+              "score": 41
             },
             {
               "indicator": "PMI_COMP",
               "display_name": "PMI Composite",
               "tooltip": "Composite PMI (manufacturing + services)",
               "signal": "bullish",
-              "signal_value": 0.267,
+              "signal_value": 0.733,
               "ind_weight": 0.6,
-              "actual": 52.3,
-              "forecast": 51.9,
+              "actual": 53.4,
+              "forecast": 52.3,
               "previous": 52.9,
-              "surprise_diff": 0.4,
+              "surprise_diff": 1.1,
               "event_name": "S&P Global Composite PMI (Nov)",
-              "release_date": "2026-11-23",
+              "release_date": "2026-12-03",
               "impact": "medium",
-              "score": 27
+              "score": 73
             }
           ],
           "freshness": {
-            "event_date": "2026-11-23",
-            "age_days": 9,
+            "event_date": "2026-12-03",
+            "age_days": 0,
             "indicator": "S&P Global Services PMI (Nov)"
           }
         },
@@ -1905,7 +1905,7 @@
           ],
           "freshness": {
             "event_date": "2026-11-20",
-            "age_days": 12,
+            "age_days": 13,
             "indicator": "Retail Sales MoM (Oct)"
           }
         },
@@ -1941,11 +1941,11 @@
               "signal": "bearish",
               "signal_value": -0.333,
               "ind_weight": 0.6,
-              "actual": 3.5,
-              "forecast": 3.6,
-              "previous": 3.7,
+              "actual": 3.6,
+              "forecast": 3.7,
+              "previous": 3.8,
               "surprise_diff": -0.1,
-              "event_name": "Average Earnings excl. Bonus (Sep)",
+              "event_name": "Average Earnings incl. Bonus (Sep)",
               "release_date": "2026-11-17",
               "impact": "medium",
               "score": -33
@@ -1953,7 +1953,7 @@
           ],
           "freshness": {
             "event_date": "2026-11-05",
-            "age_days": 27,
+            "age_days": 28,
             "indicator": "BoE Interest Rate Decision"
           }
         },
@@ -1963,30 +1963,30 @@
           "weight_orig": 0.04,
           "weight_eff": 0.012,
           "signal": "neutral",
-          "signal_value": -0.105,
-          "score": -11,
+          "signal_value": 0.0,
+          "score": 0,
           "factors": [
             {
               "indicator": "PPI",
               "display_name": "PPI",
               "tooltip": "Producer Price Index — upstream inflation",
-              "signal": "bearish",
-              "signal_value": -0.105,
+              "signal": "neutral",
+              "signal_value": 0.0,
               "ind_weight": 1.0,
-              "actual": 0.4,
-              "forecast": 0.6,
-              "previous": 0.8,
-              "surprise_diff": -0.2,
-              "event_name": "PPI Output MoM (Oct)",
+              "actual": 5.1,
+              "forecast": 5.1,
+              "previous": 4.7,
+              "surprise_diff": 0.0,
+              "event_name": "PPI Output YoY (Oct)",
               "release_date": "2026-11-18",
               "impact": "medium",
-              "score": -10
+              "score": 0
             }
           ],
           "freshness": {
             "event_date": "2026-11-18",
-            "age_days": 14,
-            "indicator": "PPI Output MoM (Oct)"
+            "age_days": 15,
+            "indicator": "PPI Output YoY (Oct)"
           }
         },
         {
@@ -2049,7 +2049,7 @@
           ],
           "freshness": {
             "event_date": "2026-11-20",
-            "age_days": 12,
+            "age_days": 13,
             "indicator": "Consumer Confidence (Nov)"
           }
         },
@@ -2081,16 +2081,16 @@
           ],
           "freshness": {
             "event_date": "2026-11-05",
-            "age_days": 27,
+            "age_days": 28,
             "indicator": "BoE MPC Vote (2026-11-05)"
           }
         }
       ],
       "freshness": {
-        "avg_age_days": 15.5,
-        "weighted_avg_age": 15.8,
-        "min_age_days": 1,
-        "max_age_days": 27
+        "avg_age_days": 15.6,
+        "weighted_avg_age": 16.0,
+        "min_age_days": 0,
+        "max_age_days": 28
       },
       "factors": {
         "GDP": {
@@ -2132,11 +2132,11 @@
           "signal": "neutral",
           "signal_value": 0.0,
           "ind_weight": 0.8,
-          "actual": 0.3,
-          "forecast": 0.3,
-          "previous": 0.2,
+          "actual": 2.8,
+          "forecast": 2.8,
+          "previous": 2.8,
           "surprise_diff": 0.0,
-          "event_name": "Core Inflation Rate MoM (Oct)",
+          "event_name": "Core Inflation Rate YoY (Oct)",
           "release_date": "2026-11-18",
           "impact": "high",
           "score": 0
@@ -2209,33 +2209,33 @@
           "indicator": "PMI_SVC",
           "display_name": "PMI Services",
           "tooltip": "Services PMI (ISM) — above 50 = expansion",
-          "signal": "bearish",
-          "signal_value": -0.317,
+          "signal": "bullish",
+          "signal_value": 0.413,
           "ind_weight": 1.0,
-          "actual": 52.0,
-          "forecast": 53.0,
+          "actual": 53.3,
+          "forecast": 52.0,
           "previous": 52.8,
-          "surprise_diff": -1.0,
+          "surprise_diff": 1.3,
           "event_name": "S&P Global Services PMI (Nov)",
-          "release_date": "2026-11-23",
+          "release_date": "2026-12-03",
           "impact": "high",
-          "score": -32
+          "score": 41
         },
         "PMI_COMP": {
           "indicator": "PMI_COMP",
           "display_name": "PMI Composite",
           "tooltip": "Composite PMI (manufacturing + services)",
           "signal": "bullish",
-          "signal_value": 0.267,
+          "signal_value": 0.733,
           "ind_weight": 0.6,
-          "actual": 52.3,
-          "forecast": 51.9,
+          "actual": 53.4,
+          "forecast": 52.3,
           "previous": 52.9,
-          "surprise_diff": 0.4,
+          "surprise_diff": 1.1,
           "event_name": "S&P Global Composite PMI (Nov)",
-          "release_date": "2026-11-23",
+          "release_date": "2026-12-03",
           "impact": "medium",
-          "score": 27
+          "score": 73
         },
         "RETAIL_SALES": {
           "indicator": "RETAIL_SALES",
@@ -2276,11 +2276,11 @@
           "signal": "bearish",
           "signal_value": -0.333,
           "ind_weight": 0.6,
-          "actual": 3.5,
-          "forecast": 3.6,
-          "previous": 3.7,
+          "actual": 3.6,
+          "forecast": 3.7,
+          "previous": 3.8,
           "surprise_diff": -0.1,
-          "event_name": "Average Earnings excl. Bonus (Sep)",
+          "event_name": "Average Earnings incl. Bonus (Sep)",
           "release_date": "2026-11-17",
           "impact": "medium",
           "score": -33
@@ -2289,17 +2289,17 @@
           "indicator": "PPI",
           "display_name": "PPI",
           "tooltip": "Producer Price Index — upstream inflation",
-          "signal": "bearish",
-          "signal_value": -0.105,
+          "signal": "neutral",
+          "signal_value": 0.0,
           "ind_weight": 1.0,
-          "actual": 0.4,
-          "forecast": 0.6,
-          "previous": 0.8,
-          "surprise_diff": -0.2,
-          "event_name": "PPI Output MoM (Oct)",
+          "actual": 5.1,
+          "forecast": 5.1,
+          "previous": 4.7,
+          "surprise_diff": 0.0,
+          "event_name": "PPI Output YoY (Oct)",
           "release_date": "2026-11-18",
           "impact": "medium",
-          "score": -10
+          "score": 0
         },
         "CONFIDENCE": {
           "indicator": "CONFIDENCE",
@@ -2369,12 +2369,12 @@
     },
     "JPY": {
       "ccy": "JPY",
-      "heatmap": 51,
-      "macro_score": 1,
+      "heatmap": 53,
+      "macro_score": 5,
       "bias": "neut",
-      "bull_count": 3,
+      "bull_count": 4,
       "bear_count": 1,
-      "neutral_count": 6,
+      "neutral_count": 5,
       "model_coverage": 0.98,
       "categories": [
         {
@@ -2405,7 +2405,7 @@
           ],
           "freshness": {
             "event_date": "2026-11-15",
-            "age_days": 17,
+            "age_days": 18,
             "indicator": "GDP Growth Rate QoQ (Q3)"
           }
         },
@@ -2453,7 +2453,7 @@
           ],
           "freshness": {
             "event_date": "2026-11-19",
-            "age_days": 13,
+            "age_days": 14,
             "indicator": "Inflation Rate YoY (Oct)"
           }
         },
@@ -2485,7 +2485,7 @@
           ],
           "freshness": {
             "event_date": "2026-11-30",
-            "age_days": 2,
+            "age_days": 3,
             "indicator": "Unemployment Rate (Oct)"
           }
         },
@@ -2495,30 +2495,30 @@
           "weight_orig": 0.1,
           "weight_eff": 0.1,
           "signal": "bearish",
-          "signal_value": -1.0,
-          "score": -100,
+          "signal_value": -0.826,
+          "score": -83,
           "factors": [
             {
               "indicator": "INDUSTRIAL_PROD",
               "display_name": "Industrial Prod.",
               "tooltip": "Industrial production output",
               "signal": "bearish",
-              "signal_value": -1.0,
+              "signal_value": -0.826,
               "ind_weight": 1.0,
-              "actual": -1.6,
-              "forecast": 2.2,
-              "previous": 2.0,
-              "surprise_diff": -3.8,
-              "event_name": "Industrial Production MoM (Oct)",
+              "actual": -1.1,
+              "forecast": null,
+              "previous": 0.8,
+              "surprise_diff": -1.9,
+              "event_name": "Industrial Production Forecast 2m Ahead MoM (Dec)",
               "release_date": "2026-11-29",
               "impact": "medium",
-              "score": -100
+              "score": -83
             }
           ],
           "freshness": {
             "event_date": "2026-11-29",
-            "age_days": 3,
-            "indicator": "Industrial Production MoM (Oct)"
+            "age_days": 4,
+            "indicator": "Industrial Production Forecast 2m Ahead MoM (Dec)"
           }
         },
         {
@@ -2549,7 +2549,7 @@
           ],
           "freshness": {
             "event_date": "2026-12-01",
-            "age_days": 1,
+            "age_days": 2,
             "indicator": "S&P Global Manufacturing PMI (Nov)"
           }
         },
@@ -2557,26 +2557,26 @@
           "category": "PMI_SVC",
           "label": "PMI Services",
           "weight_orig": 0.08,
-          "weight_eff": 0.024,
-          "signal": "neutral",
-          "signal_value": 0.135,
-          "score": 13,
+          "weight_eff": 0.08,
+          "signal": "bullish",
+          "signal_value": 0.154,
+          "score": 15,
           "factors": [
             {
               "indicator": "PMI_SVC",
               "display_name": "PMI Services",
               "tooltip": "Services PMI (ISM) — above 50 = expansion",
               "signal": "bullish",
-              "signal_value": 0.095,
+              "signal_value": 0.127,
               "ind_weight": 1.0,
-              "actual": 51.7,
-              "forecast": 52.0,
-              "previous": 51.3,
-              "surprise_diff": -0.3,
-              "event_name": "S&P Global Services PMI (Oct)",
-              "release_date": "2026-11-05",
+              "actual": 50.9,
+              "forecast": 50.5,
+              "previous": 51.7,
+              "surprise_diff": 0.4,
+              "event_name": "S&P Global Services PMI (Nov)",
+              "release_date": "2026-12-03",
               "impact": "high",
-              "score": 10
+              "score": 13
             },
             {
               "indicator": "PMI_COMP",
@@ -2585,20 +2585,20 @@
               "signal": "bullish",
               "signal_value": 0.2,
               "ind_weight": 0.6,
-              "actual": 52.1,
-              "forecast": 52.3,
-              "previous": 52.3,
-              "surprise_diff": -0.2,
-              "event_name": "S&P Global Composite PMI (Oct)",
-              "release_date": "2026-11-05",
+              "actual": 51.7,
+              "forecast": 51.5,
+              "previous": 52.1,
+              "surprise_diff": 0.2,
+              "event_name": "S&P Global Composite PMI (Nov)",
+              "release_date": "2026-12-03",
               "impact": "medium",
               "score": 20
             }
           ],
           "freshness": {
-            "event_date": "2026-11-05",
-            "age_days": 27,
-            "indicator": "S&P Global Services PMI (Oct)"
+            "event_date": "2026-12-03",
+            "age_days": 0,
+            "indicator": "S&P Global Services PMI (Nov)"
           }
         },
         {
@@ -2629,7 +2629,7 @@
           ],
           "freshness": {
             "event_date": "2026-11-29",
-            "age_days": 3,
+            "age_days": 4,
             "indicator": "Retail Sales YoY (Oct)"
           }
         },
@@ -2661,7 +2661,7 @@
           ],
           "freshness": {
             "event_date": "2026-10-30",
-            "age_days": 33,
+            "age_days": 34,
             "indicator": "BoJ Interest Rate Decision"
           }
         },
@@ -2693,7 +2693,7 @@
           ],
           "freshness": {
             "event_date": "2026-11-24",
-            "age_days": 8,
+            "age_days": 9,
             "indicator": "Producer Price Index YoY (Oct)"
           }
         },
@@ -2757,16 +2757,16 @@
           ],
           "freshness": {
             "event_date": "2026-12-02",
-            "age_days": 0,
+            "age_days": 1,
             "indicator": "Consumer Confidence (Nov)"
           }
         }
       ],
       "freshness": {
-        "avg_age_days": 10.7,
-        "weighted_avg_age": 11.9,
+        "avg_age_days": 8.9,
+        "weighted_avg_age": 10.6,
         "min_age_days": 0,
-        "max_age_days": 33
+        "max_age_days": 34
       },
       "factors": {
         "GDP": {
@@ -2838,16 +2838,16 @@
           "display_name": "Industrial Prod.",
           "tooltip": "Industrial production output",
           "signal": "bearish",
-          "signal_value": -1.0,
+          "signal_value": -0.826,
           "ind_weight": 1.0,
-          "actual": -1.6,
-          "forecast": 2.2,
-          "previous": 2.0,
-          "surprise_diff": -3.8,
-          "event_name": "Industrial Production MoM (Oct)",
+          "actual": -1.1,
+          "forecast": null,
+          "previous": 0.8,
+          "surprise_diff": -1.9,
+          "event_name": "Industrial Production Forecast 2m Ahead MoM (Dec)",
           "release_date": "2026-11-29",
           "impact": "medium",
-          "score": -100
+          "score": -83
         },
         "PMI_MFG": {
           "indicator": "PMI_MFG",
@@ -2870,16 +2870,16 @@
           "display_name": "PMI Services",
           "tooltip": "Services PMI (ISM) — above 50 = expansion",
           "signal": "bullish",
-          "signal_value": 0.095,
+          "signal_value": 0.127,
           "ind_weight": 1.0,
-          "actual": 51.7,
-          "forecast": 52.0,
-          "previous": 51.3,
-          "surprise_diff": -0.3,
-          "event_name": "S&P Global Services PMI (Oct)",
-          "release_date": "2026-11-05",
+          "actual": 50.9,
+          "forecast": 50.5,
+          "previous": 51.7,
+          "surprise_diff": 0.4,
+          "event_name": "S&P Global Services PMI (Nov)",
+          "release_date": "2026-12-03",
           "impact": "high",
-          "score": 10
+          "score": 13
         },
         "PMI_COMP": {
           "indicator": "PMI_COMP",
@@ -2888,12 +2888,12 @@
           "signal": "bullish",
           "signal_value": 0.2,
           "ind_weight": 0.6,
-          "actual": 52.1,
-          "forecast": 52.3,
-          "previous": 52.3,
-          "surprise_diff": -0.2,
-          "event_name": "S&P Global Composite PMI (Oct)",
-          "release_date": "2026-11-05",
+          "actual": 51.7,
+          "forecast": 51.5,
+          "previous": 52.1,
+          "surprise_diff": 0.2,
+          "event_name": "S&P Global Composite PMI (Nov)",
+          "release_date": "2026-12-03",
           "impact": "medium",
           "score": 20
         },
@@ -3033,7 +3033,7 @@
           ],
           "freshness": {
             "event_date": "2026-11-30",
-            "age_days": 2,
+            "age_days": 3,
             "indicator": "GDP Growth Rate QoQ (Q3)"
           }
         },
@@ -3065,7 +3065,7 @@
           ],
           "freshness": {
             "event_date": "2026-12-02",
-            "age_days": 0,
+            "age_days": 1,
             "indicator": "Inflation Rate YoY (Nov)"
           }
         },
@@ -3097,7 +3097,7 @@
           ],
           "freshness": {
             "event_date": "2026-11-05",
-            "age_days": 27,
+            "age_days": 28,
             "indicator": "Unemployment Rate n.s.a (Oct)"
           }
         },
@@ -3129,7 +3129,7 @@
           ],
           "freshness": {
             "event_date": "2026-11-19",
-            "age_days": 13,
+            "age_days": 14,
             "indicator": "Industrial Production YoY (Q3)"
           }
         },
@@ -3161,7 +3161,7 @@
           ],
           "freshness": {
             "event_date": "2026-12-01",
-            "age_days": 1,
+            "age_days": 2,
             "indicator": "procure.ch Manufacturing PMI (Nov)"
           }
         },
@@ -3193,7 +3193,7 @@
           ],
           "freshness": {
             "event_date": "2026-12-01",
-            "age_days": 1,
+            "age_days": 2,
             "indicator": "Retail Sales MoM (Oct)"
           }
         },
@@ -3225,7 +3225,7 @@
           ],
           "freshness": {
             "event_date": "2026-09-24",
-            "age_days": 69,
+            "age_days": 70,
             "indicator": "Interest Rate Decision (Q3)"
           }
         },
@@ -3257,7 +3257,7 @@
           ],
           "freshness": {
             "event_date": "2026-11-13",
-            "age_days": 19,
+            "age_days": 20,
             "indicator": "Producer Price Index YoY (Oct)"
           }
         },
@@ -3321,16 +3321,16 @@
           ],
           "freshness": {
             "event_date": "2026-11-06",
-            "age_days": 26,
+            "age_days": 27,
             "indicator": "Consumer Confidence (Oct)"
           }
         }
       ],
       "freshness": {
-        "avg_age_days": 17.6,
-        "weighted_avg_age": 15.9,
-        "min_age_days": 0,
-        "max_age_days": 69
+        "avg_age_days": 18.6,
+        "weighted_avg_age": 16.9,
+        "min_age_days": 1,
+        "max_age_days": 70
       },
       "factors": {
         "GDP": {
@@ -3513,8 +3513,8 @@
     },
     "CAD": {
       "ccy": "CAD",
-      "heatmap": 43,
-      "macro_score": -13,
+      "heatmap": 42,
+      "macro_score": -15,
       "bias": "wbear",
       "bull_count": 3,
       "bear_count": 6,
@@ -3549,7 +3549,7 @@
           ],
           "freshness": {
             "event_date": "2026-11-30",
-            "age_days": 2,
+            "age_days": 3,
             "indicator": "GDP Growth Rate QoQ (Q3)"
           }
         },
@@ -3597,7 +3597,7 @@
           ],
           "freshness": {
             "event_date": "2026-11-16",
-            "age_days": 16,
+            "age_days": 17,
             "indicator": "Inflation Rate YoY (Oct)"
           }
         },
@@ -3645,7 +3645,7 @@
           ],
           "freshness": {
             "event_date": "2026-11-06",
-            "age_days": 26,
+            "age_days": 27,
             "indicator": "Employment Change (Oct)"
           }
         },
@@ -3677,7 +3677,7 @@
           ],
           "freshness": {
             "event_date": "2026-12-01",
-            "age_days": 1,
+            "age_days": 2,
             "indicator": "S&P Global Manufacturing PMI (Nov)"
           }
         },
@@ -3725,7 +3725,7 @@
           ],
           "freshness": {
             "event_date": "2026-11-04",
-            "age_days": 28,
+            "age_days": 29,
             "indicator": "S&P Global Services PMI (Oct)"
           }
         },
@@ -3733,32 +3733,32 @@
           "category": "RETAIL",
           "label": "Retail Sales",
           "weight_orig": 0.06,
-          "weight_eff": 0.06,
-          "signal": "bearish",
-          "signal_value": -0.8,
-          "score": -80,
+          "weight_eff": 0.018,
+          "signal": "neutral",
+          "signal_value": 0.0,
+          "score": 0,
           "factors": [
             {
               "indicator": "RETAIL_SALES",
               "display_name": "Retail Sales",
               "tooltip": "Monthly retail sales change",
-              "signal": "bearish",
-              "signal_value": -0.8,
+              "signal": "neutral",
+              "signal_value": 0.0,
               "ind_weight": 1.0,
-              "actual": -1.5,
-              "forecast": 0.5,
-              "previous": 0.8,
-              "surprise_diff": -2.0,
-              "event_name": "Retail Sales MoM (Oct)",
+              "actual": 0.8,
+              "forecast": 0.7,
+              "previous": 1.4,
+              "surprise_diff": 0.1,
+              "event_name": "Retail Sales MoM (Sep)",
               "release_date": "2026-11-20",
               "impact": "high",
-              "score": -80
+              "score": 0
             }
           ],
           "freshness": {
             "event_date": "2026-11-20",
-            "age_days": 12,
-            "indicator": "Retail Sales MoM (Oct)"
+            "age_days": 13,
+            "indicator": "Retail Sales MoM (Sep)"
           }
         },
         {
@@ -3789,7 +3789,7 @@
           ],
           "freshness": {
             "event_date": "2026-10-28",
-            "age_days": 35,
+            "age_days": 36,
             "indicator": "BoC Interest Rate Decision"
           }
         },
@@ -3821,7 +3821,7 @@
           ],
           "freshness": {
             "event_date": "2026-11-19",
-            "age_days": 13,
+            "age_days": 14,
             "indicator": "Producer Price Index YoY (Oct)"
           }
         },
@@ -3853,7 +3853,7 @@
           ],
           "freshness": {
             "event_date": "2026-11-27",
-            "age_days": 5,
+            "age_days": 6,
             "indicator": "Current Account (Q3)"
           }
         },
@@ -3861,40 +3861,40 @@
           "category": "COMMODITY",
           "label": "Commodity",
           "weight_orig": 0.15,
-          "weight_eff": 0.045,
-          "signal": "neutral",
-          "signal_value": 0.0,
-          "score": 0,
+          "weight_eff": 0.15,
+          "signal": "bearish",
+          "signal_value": -0.488,
+          "score": -49,
           "factors": [
             {
               "indicator": "WTI_TREND",
               "display_name": "WTI Trend",
               "tooltip": "WTI Crude Oil 20-day rate of change — CAD proxy",
-              "signal": "neutral",
-              "signal_value": 0.0,
+              "signal": "bearish",
+              "signal_value": -0.488,
               "ind_weight": 0.75,
-              "actual": 87.12,
+              "actual": 86.13,
               "forecast": null,
-              "previous": 88.12,
-              "surprise_diff": -1.13,
+              "previous": 90.52,
+              "surprise_diff": -4.85,
               "event_name": "WTI Crude Oil 20D ROC",
-              "release_date": "2026-12-02",
+              "release_date": "2026-12-03",
               "impact": "high",
-              "score": 0
+              "score": -49
             }
           ],
           "freshness": {
-            "event_date": "2026-12-02",
+            "event_date": "2026-12-03",
             "age_days": 0,
             "indicator": "WTI Crude Oil 20D ROC"
           }
         }
       ],
       "freshness": {
-        "avg_age_days": 13.8,
-        "weighted_avg_age": 13.3,
+        "avg_age_days": 14.7,
+        "weighted_avg_age": 14.1,
         "min_age_days": 0,
-        "max_age_days": 35
+        "max_age_days": 36
       },
       "factors": {
         "GDP": {
@@ -4029,17 +4029,17 @@
           "indicator": "RETAIL_SALES",
           "display_name": "Retail Sales",
           "tooltip": "Monthly retail sales change",
-          "signal": "bearish",
-          "signal_value": -0.8,
+          "signal": "neutral",
+          "signal_value": 0.0,
           "ind_weight": 1.0,
-          "actual": -1.5,
-          "forecast": 0.5,
-          "previous": 0.8,
-          "surprise_diff": -2.0,
-          "event_name": "Retail Sales MoM (Oct)",
+          "actual": 0.8,
+          "forecast": 0.7,
+          "previous": 1.4,
+          "surprise_diff": 0.1,
+          "event_name": "Retail Sales MoM (Sep)",
           "release_date": "2026-11-20",
           "impact": "high",
-          "score": -80
+          "score": 0
         },
         "INTEREST_RATE": {
           "indicator": "INTEREST_RATE",
@@ -4093,28 +4093,28 @@
           "indicator": "WTI_TREND",
           "display_name": "WTI Trend",
           "tooltip": "WTI Crude Oil 20-day rate of change — CAD proxy",
-          "signal": "neutral",
-          "signal_value": 0.0,
+          "signal": "bearish",
+          "signal_value": -0.488,
           "ind_weight": 0.75,
-          "actual": 87.12,
+          "actual": 86.13,
           "forecast": null,
-          "previous": 88.12,
-          "surprise_diff": -1.13,
+          "previous": 90.52,
+          "surprise_diff": -4.85,
           "event_name": "WTI Crude Oil 20D ROC",
-          "release_date": "2026-12-02",
+          "release_date": "2026-12-03",
           "impact": "high",
-          "score": 0
+          "score": -49
         }
       }
     },
     "AUD": {
       "ccy": "AUD",
-      "heatmap": 51,
-      "macro_score": 3,
+      "heatmap": 50,
+      "macro_score": 0,
       "bias": "neut",
-      "bull_count": 4,
+      "bull_count": 3,
       "bear_count": 4,
-      "neutral_count": 1,
+      "neutral_count": 2,
       "model_coverage": 0.825,
       "categories": [
         {
@@ -4145,7 +4145,7 @@
           ],
           "freshness": {
             "event_date": "2026-12-02",
-            "age_days": 0,
+            "age_days": 1,
             "indicator": "GDP Growth Rate QoQ (Q3)"
           }
         },
@@ -4177,7 +4177,7 @@
           ],
           "freshness": {
             "event_date": "2026-11-25",
-            "age_days": 7,
+            "age_days": 8,
             "indicator": "Inflation Rate YoY (Oct)"
           }
         },
@@ -4225,7 +4225,7 @@
           ],
           "freshness": {
             "event_date": "2026-11-19",
-            "age_days": 13,
+            "age_days": 14,
             "indicator": "Employment Change (Oct)"
           }
         },
@@ -4257,7 +4257,7 @@
           ],
           "freshness": {
             "event_date": "2026-11-30",
-            "age_days": 2,
+            "age_days": 3,
             "indicator": "S&P Global Manufacturing PMI (Nov)"
           }
         },
@@ -4265,48 +4265,48 @@
           "category": "PMI_SVC",
           "label": "PMI Services",
           "weight_orig": 0.074,
-          "weight_eff": 0.074,
-          "signal": "bullish",
-          "signal_value": 0.264,
-          "score": 26,
+          "weight_eff": 0.022,
+          "signal": "neutral",
+          "signal_value": -0.135,
+          "score": -13,
           "factors": [
             {
               "indicator": "PMI_SVC",
               "display_name": "PMI Services",
               "tooltip": "Services PMI (ISM) — above 50 = expansion",
-              "signal": "bullish",
-              "signal_value": 0.222,
+              "signal": "bearish",
+              "signal_value": -0.095,
               "ind_weight": 1.0,
-              "actual": 48.5,
-              "forecast": 47.8,
-              "previous": 51.9,
-              "surprise_diff": 0.7,
-              "event_name": "S&P Global Services PMI (Oct)",
-              "release_date": "2026-11-03",
+              "actual": 46.3,
+              "forecast": 46.2,
+              "previous": 48.5,
+              "surprise_diff": 0.1,
+              "event_name": "S&P Global Services PMI (Nov)",
+              "release_date": "2026-12-02",
               "impact": "high",
-              "score": 22
+              "score": -10
             },
             {
               "indicator": "PMI_COMP",
               "display_name": "PMI Composite",
               "tooltip": "Composite PMI (manufacturing + services)",
-              "signal": "bullish",
-              "signal_value": 0.333,
+              "signal": "bearish",
+              "signal_value": -0.2,
               "ind_weight": 0.6,
-              "actual": 48.2,
-              "forecast": 47.7,
-              "previous": 51.3,
-              "surprise_diff": 0.5,
-              "event_name": "S&P Global Composite PMI (Oct)",
-              "release_date": "2026-11-03",
+              "actual": 46.3,
+              "forecast": 46.1,
+              "previous": 48.2,
+              "surprise_diff": 0.2,
+              "event_name": "S&P Global Composite PMI (Nov)",
+              "release_date": "2026-12-02",
               "impact": "medium",
-              "score": 33
+              "score": -20
             }
           ],
           "freshness": {
-            "event_date": "2026-11-03",
-            "age_days": 29,
-            "indicator": "S&P Global Services PMI (Oct)"
+            "event_date": "2026-12-02",
+            "age_days": 1,
+            "indicator": "S&P Global Services PMI (Nov)"
           }
         },
         {
@@ -4337,7 +4337,7 @@
           ],
           "freshness": {
             "event_date": "2026-11-03",
-            "age_days": 29,
+            "age_days": 30,
             "indicator": "Interest Rate Decision (Nov)"
           }
         },
@@ -4369,7 +4369,7 @@
           ],
           "freshness": {
             "event_date": "2026-10-30",
-            "age_days": 33,
+            "age_days": 34,
             "indicator": "Producer Price Index YoY (Q3)"
           }
         },
@@ -4417,7 +4417,7 @@
           ],
           "freshness": {
             "event_date": "2026-11-10",
-            "age_days": 22,
+            "age_days": 23,
             "indicator": "NAB Business Confidence (Oct)"
           }
         },
@@ -4437,28 +4437,28 @@
               "signal": "neutral",
               "signal_value": 0.0,
               "ind_weight": 0.75,
-              "actual": 91.28,
+              "actual": 91.95,
               "forecast": null,
-              "previous": 91.03,
-              "surprise_diff": 0.27,
+              "previous": 91.95,
+              "surprise_diff": 0.0,
               "event_name": "Iron Ore 20D ROC",
-              "release_date": "2026-12-02",
+              "release_date": "2026-12-03",
               "impact": "high",
               "score": 0
             }
           ],
           "freshness": {
-            "event_date": "2026-12-02",
+            "event_date": "2026-12-03",
             "age_days": 0,
             "indicator": "Iron Ore 20D ROC"
           }
         }
       ],
       "freshness": {
-        "avg_age_days": 15.0,
-        "weighted_avg_age": 11.6,
+        "avg_age_days": 12.7,
+        "weighted_avg_age": 9.9,
         "min_age_days": 0,
-        "max_age_days": 33
+        "max_age_days": 34
       },
       "factors": {
         "GDP": {
@@ -4545,33 +4545,33 @@
           "indicator": "PMI_SVC",
           "display_name": "PMI Services",
           "tooltip": "Services PMI (ISM) — above 50 = expansion",
-          "signal": "bullish",
-          "signal_value": 0.222,
+          "signal": "bearish",
+          "signal_value": -0.095,
           "ind_weight": 1.0,
-          "actual": 48.5,
-          "forecast": 47.8,
-          "previous": 51.9,
-          "surprise_diff": 0.7,
-          "event_name": "S&P Global Services PMI (Oct)",
-          "release_date": "2026-11-03",
+          "actual": 46.3,
+          "forecast": 46.2,
+          "previous": 48.5,
+          "surprise_diff": 0.1,
+          "event_name": "S&P Global Services PMI (Nov)",
+          "release_date": "2026-12-02",
           "impact": "high",
-          "score": 22
+          "score": -10
         },
         "PMI_COMP": {
           "indicator": "PMI_COMP",
           "display_name": "PMI Composite",
           "tooltip": "Composite PMI (manufacturing + services)",
-          "signal": "bullish",
-          "signal_value": 0.333,
+          "signal": "bearish",
+          "signal_value": -0.2,
           "ind_weight": 0.6,
-          "actual": 48.2,
-          "forecast": 47.7,
-          "previous": 51.3,
-          "surprise_diff": 0.5,
-          "event_name": "S&P Global Composite PMI (Oct)",
-          "release_date": "2026-11-03",
+          "actual": 46.3,
+          "forecast": 46.1,
+          "previous": 48.2,
+          "surprise_diff": 0.2,
+          "event_name": "S&P Global Composite PMI (Nov)",
+          "release_date": "2026-12-02",
           "impact": "medium",
-          "score": 33
+          "score": -20
         },
         "INTEREST_RATE": {
           "indicator": "INTEREST_RATE",
@@ -4644,12 +4644,12 @@
           "signal": "neutral",
           "signal_value": 0.0,
           "ind_weight": 0.75,
-          "actual": 91.28,
+          "actual": 91.95,
           "forecast": null,
-          "previous": 91.03,
-          "surprise_diff": 0.27,
+          "previous": 91.95,
+          "surprise_diff": 0.0,
           "event_name": "Iron Ore 20D ROC",
-          "release_date": "2026-12-02",
+          "release_date": "2026-12-03",
           "impact": "high",
           "score": 0
         }
@@ -4693,7 +4693,7 @@
           ],
           "freshness": {
             "event_date": "2026-09-16",
-            "age_days": 77,
+            "age_days": 78,
             "indicator": "GDP Growth Rate QoQ (Q2)"
           }
         },
@@ -4725,7 +4725,7 @@
           ],
           "freshness": {
             "event_date": "2026-10-21",
-            "age_days": 42,
+            "age_days": 43,
             "indicator": "Inflation Rate YoY (Q3)"
           }
         },
@@ -4773,7 +4773,7 @@
           ],
           "freshness": {
             "event_date": "2026-11-03",
-            "age_days": 29,
+            "age_days": 30,
             "indicator": "Employment Change QoQ (Q3)"
           }
         },
@@ -4805,7 +4805,7 @@
           ],
           "freshness": {
             "event_date": "2026-11-22",
-            "age_days": 10,
+            "age_days": 11,
             "indicator": "Retail Sales QoQ (Q3)"
           }
         },
@@ -4837,7 +4837,7 @@
           ],
           "freshness": {
             "event_date": "2026-10-28",
-            "age_days": 35,
+            "age_days": 36,
             "indicator": "RBNZ Interest Rate Decision"
           }
         },
@@ -4869,7 +4869,7 @@
           ],
           "freshness": {
             "event_date": "2026-11-17",
-            "age_days": 15,
+            "age_days": 16,
             "indicator": "Producer Price Index QoQ (Q3)"
           }
         },
@@ -4917,7 +4917,7 @@
           ],
           "freshness": {
             "event_date": "2026-11-30",
-            "age_days": 2,
+            "age_days": 3,
             "indicator": "ANZ Business Confidence (Nov)"
           }
         },
@@ -4937,28 +4937,28 @@
               "signal": "bullish",
               "signal_value": 0.333,
               "ind_weight": 0.75,
-              "actual": 17.27,
+              "actual": 17.12,
               "forecast": null,
               "previous": 15.19,
-              "surprise_diff": 13.69,
+              "surprise_diff": 12.71,
               "event_name": "Dairy Futures 20D ROC (DC=F)",
-              "release_date": "2026-12-02",
+              "release_date": "2026-12-03",
               "impact": "high",
               "score": 33
             }
           ],
           "freshness": {
-            "event_date": "2026-12-02",
+            "event_date": "2026-12-03",
             "age_days": 0,
             "indicator": "Dairy Futures 20D ROC (DC=F)"
           }
         }
       ],
       "freshness": {
-        "avg_age_days": 26.2,
-        "weighted_avg_age": 38.0,
+        "avg_age_days": 27.1,
+        "weighted_avg_age": 39.0,
         "min_age_days": 0,
-        "max_age_days": 77
+        "max_age_days": 78
       },
       "factors": {
         "GDP": {
@@ -5112,12 +5112,12 @@
           "signal": "bullish",
           "signal_value": 0.333,
           "ind_weight": 0.75,
-          "actual": 17.27,
+          "actual": 17.12,
           "forecast": null,
           "previous": 15.19,
-          "surprise_diff": 13.69,
+          "surprise_diff": 12.71,
           "event_name": "Dairy Futures 20D ROC (DC=F)",
-          "release_date": "2026-12-02",
+          "release_date": "2026-12-03",
           "impact": "high",
           "score": 33
         }

@@ -1,0 +1,2155 @@
+{
+  "snapshotVersion": "1.0",
+  "engineVersion": "3.1.0",
+  "build": "2026-07-12",
+  "status": "complete",
+  "date": "2026-12-02",
+  "datasetId": "2026-12-02T13:50:07.771536+00:00",
+  "generatedAt": "2026-12-02T13:50:27.648Z",
+  "cotReportDate": "2026-11-24",
+  "newsLoaded": true,
+  "heatmapLoaded": true,
+  "cotLoaded": true,
+  "goldLoaded": true,
+  "hasNews": true,
+  "newsCount": 21,
+  "currencies": {
+    "USD": {
+      "cotScore": -2,
+      "tqScore": -3,
+      "weeklyScore": -10,
+      "heatmapScore": 5,
+      "newsScore": -2,
+      "penalty": -10,
+      "finalScore": -12,
+      "finalBias": "neut",
+      "conf": 65,
+      "inputs": {
+        "cotLongPct": 61.4,
+        "cotLongPct6w": 62.4,
+        "cotDelta6w": -1,
+        "cotDLong": -1260,
+        "cotDShort": -1066,
+        "tqConsistent": 4,
+        "cotNetPosition": 13151,
+        "cotPercentile3y": 75,
+        "cotModels": {
+          "legacy": {
+            "longPct": 61.4,
+            "longPct6wAgo": 62.4,
+            "deltaPct6w": -1,
+            "dLong": -1260,
+            "dShort": -1066,
+            "tqConsistent": 4,
+            "netPosition": 13151,
+            "percentile3y": 75,
+            "historyWeeks": 160,
+            "reportDate": "2026-11-24"
+          },
+          "levFunds": {
+            "longPct": 49.3,
+            "longPct6wAgo": 52.9,
+            "deltaPct6w": -4,
+            "dLong": -978,
+            "dShort": -1664,
+            "tqConsistent": 3,
+            "netPosition": -565,
+            "percentile3y": 55,
+            "historyWeeks": 160,
+            "reportDate": "2026-11-24"
+          },
+          "assetMgr": {
+            "longPct": 86.6,
+            "longPct6wAgo": 89.8,
+            "deltaPct6w": -3,
+            "dLong": -184,
+            "dShort": 263,
+            "tqConsistent": 4,
+            "netPosition": 18381,
+            "percentile3y": 91,
+            "historyWeeks": 160,
+            "reportDate": "2026-11-24"
+          }
+        },
+        "lfAmDivergence": {
+          "lfDelta": -4,
+          "amDelta": -3,
+          "opposed": false,
+          "gap": 1
+        },
+        "heatmapPercent": 72,
+        "heatmapCoverage": 1,
+        "newsImpulse": -2,
+        "newsContrib": [
+          {
+            "item": {
+              "ccy": "USD",
+              "type": "PMI",
+              "eventName": "ISM Manufacturing PMI (Nov)",
+              "impact": "high",
+              "actual": 55.4,
+              "forecast": 55,
+              "previous": 55.5,
+              "date": "2026-12-01 15:00:00",
+              "daysAgo": 1,
+              "surpriseDiff": 0.4,
+              "impulseBase": 4.44,
+              "impulse": 3.33,
+              "decay": 0.75
+            },
+            "pts": 3.33
+          },
+          {
+            "item": {
+              "ccy": "USD",
+              "type": "PMI",
+              "eventName": "S&P Global Manufacturing PMI (Nov)",
+              "impact": "high",
+              "actual": 53.8,
+              "forecast": 54.5,
+              "previous": 54.9,
+              "date": "2026-12-01 14:45:00",
+              "daysAgo": 1,
+              "surpriseDiff": -0.7,
+              "impulseBase": -7.78,
+              "impulse": -5.83,
+              "decay": 0.75
+            },
+            "pts": -5.83
+          }
+        ],
+        "cotBias": "Bearish",
+        "weeklyBias": "Bearish",
+        "heatmapBias": "Bullish",
+        "tqBias": "Strong",
+        "cotMomentumScore": -2,
+        "cotLevelScore": 36,
+        "cotDeltaScore": -2.5,
+        "cotTqFactor": 0.8333333333333333
+      },
+      "score": -12,
+      "bias": "neut",
+      "coverage": 1,
+      "heatmap": 72,
+      "cot_longPct": 61.4,
+      "cot_deltaPct6w": -1,
+      "cot_tq": 4
+    },
+    "EUR": {
+      "cotScore": 2,
+      "tqScore": 1,
+      "weeklyScore": 30,
+      "heatmapScore": -10,
+      "newsScore": -15,
+      "penalty": -5,
+      "finalScore": 8,
+      "finalBias": "neut",
+      "conf": 70,
+      "inputs": {
+        "cotLongPct": 39.6,
+        "cotLongPct6w": 38.2,
+        "cotDelta6w": 1,
+        "cotDLong": 3085,
+        "cotDShort": -16721,
+        "tqConsistent": 3,
+        "cotNetPosition": -122904,
+        "cotPercentile3y": 4,
+        "cotModels": {
+          "legacy": {
+            "longPct": 39.6,
+            "longPct6wAgo": 38.2,
+            "deltaPct6w": 1,
+            "dLong": 3085,
+            "dShort": -16721,
+            "tqConsistent": 3,
+            "netPosition": -122904,
+            "percentile3y": 4,
+            "historyWeeks": 160,
+            "reportDate": "2026-11-24"
+          },
+          "levFunds": {
+            "longPct": 40.8,
+            "longPct6wAgo": 39,
+            "deltaPct6w": 2,
+            "dLong": 8779,
+            "dShort": -11585,
+            "tqConsistent": 3,
+            "netPosition": -56223,
+            "percentile3y": 7,
+            "historyWeeks": 160,
+            "reportDate": "2026-11-24"
+          },
+          "assetMgr": {
+            "longPct": 59.5,
+            "longPct6wAgo": 62.4,
+            "deltaPct6w": -3,
+            "dLong": -11881,
+            "dShort": -15209,
+            "tqConsistent": 4,
+            "netPosition": 150562,
+            "percentile3y": 2,
+            "historyWeeks": 160,
+            "reportDate": "2026-11-24"
+          }
+        },
+        "lfAmDivergence": {
+          "lfDelta": 2,
+          "amDelta": -3,
+          "opposed": true,
+          "gap": 5
+        },
+        "heatmapPercent": 39,
+        "heatmapCoverage": 0.98,
+        "newsImpulse": -15,
+        "newsContrib": [
+          {
+            "item": {
+              "ccy": "EUR",
+              "type": "UNEMPLOYMENT",
+              "eventName": "Unemployment Rate (Oct)",
+              "impact": "high",
+              "actual": 6.5,
+              "forecast": 6.3,
+              "previous": 6.4,
+              "date": "2026-12-02 09:00:00",
+              "daysAgo": 0,
+              "surpriseDiff": 0.2,
+              "impulseBase": -6.67,
+              "impulse": -6.67,
+              "decay": 1
+            },
+            "pts": -6.67
+          },
+          {
+            "item": {
+              "ccy": "EUR",
+              "type": "EMPLOYMENT",
+              "eventName": "Unemployment Change (Nov)",
+              "impact": "high",
+              "actual": -4.234,
+              "forecast": 14.2,
+              "previous": 43.128,
+              "date": "2026-12-02 08:00:00",
+              "daysAgo": 0,
+              "surpriseDiff": -18.434,
+              "impulseBase": -4.33,
+              "impulse": -4.33,
+              "decay": 1
+            },
+            "pts": -4.33
+          },
+          {
+            "item": {
+              "ccy": "EUR",
+              "type": "UNEMPLOYMENT",
+              "eventName": "Unemployment Rate (Oct)",
+              "impact": "high",
+              "actual": 7.7,
+              "forecast": 7.6,
+              "previous": 8,
+              "date": "2026-12-01 10:00:00",
+              "daysAgo": 1,
+              "surpriseDiff": 0.1,
+              "impulseBase": -3.33,
+              "impulse": -2.5,
+              "decay": 0.75
+            },
+            "pts": -2.5
+          },
+          {
+            "item": {
+              "ccy": "EUR",
+              "type": "UNEMPLOYMENT",
+              "eventName": "Unemployment Rate (Nov)",
+              "impact": "high",
+              "actual": 7.6,
+              "forecast": 7.4,
+              "previous": 7.3,
+              "date": "2026-12-01 08:50:00",
+              "daysAgo": 1,
+              "surpriseDiff": 0.2,
+              "impulseBase": -6.67,
+              "impulse": -5,
+              "decay": 0.75
+            },
+            "pts": -5
+          },
+          {
+            "item": {
+              "ccy": "EUR",
+              "type": "RETAIL_SALES",
+              "eventName": "Retail Sales YoY (Sep)",
+              "impact": "high",
+              "actual": 8,
+              "forecast": 4.6,
+              "previous": 6.1,
+              "date": "2026-11-30 10:00:00",
+              "daysAgo": 2,
+              "surpriseDiff": 3.4,
+              "impulseBase": 10,
+              "impulse": 5,
+              "decay": 0.5
+            },
+            "pts": 5
+          },
+          {
+            "item": {
+              "ccy": "EUR",
+              "type": "CPI_MOM",
+              "eventName": "Bavaria CPI MoM (Nov)",
+              "impact": "high",
+              "actual": -0.5,
+              "forecast": null,
+              "previous": 0,
+              "date": "2026-11-30 09:00:00",
+              "daysAgo": 2,
+              "surpriseDiff": -0.5,
+              "impulseBase": -10,
+              "impulse": -5,
+              "decay": 0.5
+            },
+            "pts": -5
+          },
+          {
+            "item": {
+              "ccy": "EUR",
+              "type": "CPI_YOY",
+              "eventName": "North Rhine Westphalia CPI YoY (Nov)",
+              "impact": "high",
+              "actual": 2.5,
+              "forecast": null,
+              "previous": 2.7,
+              "date": "2026-11-30 09:00:00",
+              "daysAgo": 2,
+              "surpriseDiff": -0.2,
+              "impulseBase": -3.33,
+              "impulse": -1.67,
+              "decay": 0.5
+            },
+            "pts": -1.67
+          },
+          {
+            "item": {
+              "ccy": "EUR",
+              "type": "CPI_MOM",
+              "eventName": "Baden Wuerttemberg CPI MoM (Nov)",
+              "impact": "high",
+              "actual": -0.5,
+              "forecast": null,
+              "previous": 0.1,
+              "date": "2026-11-30 09:00:00",
+              "daysAgo": 2,
+              "surpriseDiff": -0.6,
+              "impulseBase": -10,
+              "impulse": -5,
+              "decay": 0.5
+            },
+            "pts": -5
+          },
+          {
+            "item": {
+              "ccy": "EUR",
+              "type": "CPI_MOM",
+              "eventName": "North Rhine Westphalia CPI MoM (Nov)",
+              "impact": "high",
+              "actual": -0.5,
+              "forecast": null,
+              "previous": -0.2,
+              "date": "2026-11-30 09:00:00",
+              "daysAgo": 2,
+              "surpriseDiff": -0.3,
+              "impulseBase": -10,
+              "impulse": -5,
+              "decay": 0.5
+            },
+            "pts": -5
+          },
+          {
+            "item": {
+              "ccy": "EUR",
+              "type": "CPI_MOM",
+              "eventName": "Brandenburg CPI MoM (Nov)",
+              "impact": "high",
+              "actual": -0.5,
+              "forecast": null,
+              "previous": -0.3,
+              "date": "2026-11-30 09:00:00",
+              "daysAgo": 2,
+              "surpriseDiff": -0.2,
+              "impulseBase": -6.67,
+              "impulse": -3.33,
+              "decay": 0.5
+            },
+            "pts": -3.33
+          },
+          {
+            "item": {
+              "ccy": "EUR",
+              "type": "CPI_YOY",
+              "eventName": "Hesse CPI YoY (Nov)",
+              "impact": "high",
+              "actual": 2.5,
+              "forecast": null,
+              "previous": 2.9,
+              "date": "2026-11-30 09:00:00",
+              "daysAgo": 2,
+              "surpriseDiff": -0.4,
+              "impulseBase": -6.67,
+              "impulse": -3.33,
+              "decay": 0.5
+            },
+            "pts": -3.33
+          },
+          {
+            "item": {
+              "ccy": "EUR",
+              "type": "CPI_MOM",
+              "eventName": "Hesse CPI MoM (Nov)",
+              "impact": "high",
+              "actual": -0.6,
+              "forecast": null,
+              "previous": -0.1,
+              "date": "2026-11-30 09:00:00",
+              "daysAgo": 2,
+              "surpriseDiff": -0.5,
+              "impulseBase": -10,
+              "impulse": -5,
+              "decay": 0.5
+            },
+            "pts": -5
+          },
+          {
+            "item": {
+              "ccy": "EUR",
+              "type": "RETAIL_SALES",
+              "eventName": "Retail Sales MoM (Oct)",
+              "impact": "high",
+              "actual": 0.5,
+              "forecast": 1.6,
+              "previous": -1.8,
+              "date": "2026-11-30 07:00:00",
+              "daysAgo": 2,
+              "surpriseDiff": -1.1,
+              "impulseBase": -10,
+              "impulse": -5,
+              "decay": 0.5
+            },
+            "pts": -5
+          },
+          {
+            "item": {
+              "ccy": "EUR",
+              "type": "RETAIL_SALES",
+              "eventName": "Retail Sales YoY (Oct)",
+              "impact": "high",
+              "actual": -2.1,
+              "forecast": -1.2,
+              "previous": -2,
+              "date": "2026-11-30 07:00:00",
+              "daysAgo": 2,
+              "surpriseDiff": -0.9,
+              "impulseBase": -10,
+              "impulse": -5,
+              "decay": 0.5
+            },
+            "pts": -5
+          }
+        ],
+        "cotBias": "Bullish",
+        "weeklyBias": "Bullish",
+        "heatmapBias": "Bearish",
+        "tqBias": "Moderate",
+        "cotMomentumScore": 3,
+        "cotLevelScore": -56,
+        "cotDeltaScore": 2.5,
+        "cotTqFactor": 0.75
+      },
+      "score": 8,
+      "bias": "neut",
+      "coverage": 0.98,
+      "heatmap": 39,
+      "cot_longPct": 39.6,
+      "cot_deltaPct6w": 1,
+      "cot_tq": 3
+    },
+    "GBP": {
+      "cotScore": 34,
+      "tqScore": 4,
+      "weeklyScore": -10,
+      "heatmapScore": 10,
+      "newsScore": 0,
+      "penalty": 0,
+      "finalScore": 38,
+      "finalBias": "wbull",
+      "conf": 85,
+      "inputs": {
+        "cotLongPct": 39.2,
+        "cotLongPct6w": 22.6,
+        "cotDelta6w": 17,
+        "cotDLong": -4606,
+        "cotDShort": -297,
+        "tqConsistent": 5,
+        "cotNetPosition": -36613,
+        "cotPercentile3y": 31,
+        "cotModels": {
+          "legacy": {
+            "longPct": 39.2,
+            "longPct6wAgo": 22.6,
+            "deltaPct6w": 17,
+            "dLong": -4606,
+            "dShort": -297,
+            "tqConsistent": 5,
+            "netPosition": -36613,
+            "percentile3y": 31,
+            "historyWeeks": 160,
+            "reportDate": "2026-11-24"
+          },
+          "levFunds": {
+            "longPct": 61.3,
+            "longPct6wAgo": 55.1,
+            "deltaPct6w": 6,
+            "dLong": 1049,
+            "dShort": 2931,
+            "tqConsistent": 3,
+            "netPosition": 26908,
+            "percentile3y": 32,
+            "historyWeeks": 160,
+            "reportDate": "2026-11-24"
+          },
+          "assetMgr": {
+            "longPct": 14.6,
+            "longPct6wAgo": 10.3,
+            "deltaPct6w": 4,
+            "dLong": 1436,
+            "dShort": -4073,
+            "tqConsistent": 4,
+            "netPosition": -99106,
+            "percentile3y": 26,
+            "historyWeeks": 160,
+            "reportDate": "2026-11-24"
+          }
+        },
+        "lfAmDivergence": {
+          "lfDelta": 6,
+          "amDelta": 4,
+          "opposed": false,
+          "gap": 2
+        },
+        "heatmapPercent": 64,
+        "heatmapCoverage": 1,
+        "newsImpulse": 0,
+        "newsContrib": [],
+        "cotBias": "Bullish",
+        "weeklyBias": "Bearish",
+        "heatmapBias": "Bullish",
+        "tqBias": "Strong",
+        "cotMomentumScore": 19,
+        "cotLevelScore": -30,
+        "cotDeltaScore": 40,
+        "cotTqFactor": 0.9166666666666667
+      },
+      "score": 38,
+      "bias": "wbull",
+      "coverage": 1,
+      "heatmap": 64,
+      "cot_longPct": 39.2,
+      "cot_deltaPct6w": 17,
+      "cot_tq": 5
+    },
+    "JPY": {
+      "cotScore": 20,
+      "tqScore": 3,
+      "weeklyScore": 30,
+      "heatmapScore": 5,
+      "newsScore": 0,
+      "penalty": 0,
+      "finalScore": 58,
+      "finalBias": "wbull",
+      "conf": 90,
+      "inputs": {
+        "cotLongPct": 67.2,
+        "cotLongPct6w": 57.6,
+        "cotDelta6w": 10,
+        "cotDLong": 13868,
+        "cotDShort": -9533,
+        "tqConsistent": 4,
+        "cotNetPosition": 139718,
+        "cotPercentile3y": 93,
+        "cotModels": {
+          "legacy": {
+            "longPct": 67.2,
+            "longPct6wAgo": 57.6,
+            "deltaPct6w": 10,
+            "dLong": 13868,
+            "dShort": -9533,
+            "tqConsistent": 4,
+            "netPosition": 139718,
+            "percentile3y": 93,
+            "historyWeeks": 160,
+            "reportDate": "2026-11-24"
+          },
+          "levFunds": {
+            "longPct": 48.1,
+            "longPct6wAgo": 39.8,
+            "deltaPct6w": 8,
+            "dLong": 4730,
+            "dShort": -11378,
+            "tqConsistent": 4,
+            "netPosition": -7682,
+            "percentile3y": 80,
+            "historyWeeks": 160,
+            "reportDate": "2026-11-24"
+          },
+          "assetMgr": {
+            "longPct": 67.3,
+            "longPct6wAgo": 64.5,
+            "deltaPct6w": 3,
+            "dLong": 4752,
+            "dShort": -1113,
+            "tqConsistent": 4,
+            "netPosition": 90546,
+            "percentile3y": 91,
+            "historyWeeks": 160,
+            "reportDate": "2026-11-24"
+          }
+        },
+        "lfAmDivergence": {
+          "lfDelta": 8,
+          "amDelta": 3,
+          "opposed": false,
+          "gap": 5
+        },
+        "heatmapPercent": 51,
+        "heatmapCoverage": 0.98,
+        "newsImpulse": 0,
+        "newsContrib": [],
+        "cotBias": "Bullish",
+        "weeklyBias": "Bullish",
+        "heatmapBias": "Neutral",
+        "tqBias": "Strong",
+        "cotMomentumScore": 13,
+        "cotLevelScore": 60,
+        "cotDeltaScore": 25,
+        "cotTqFactor": 0.8333333333333333
+      },
+      "score": 58,
+      "bias": "wbull",
+      "coverage": 0.98,
+      "heatmap": 51,
+      "cot_longPct": 67.2,
+      "cot_deltaPct6w": 10,
+      "cot_tq": 4
+    },
+    "CHF": {
+      "cotScore": 24,
+      "tqScore": 4,
+      "weeklyScore": 10,
+      "heatmapScore": 5,
+      "newsScore": 15,
+      "penalty": 0,
+      "finalScore": 58,
+      "finalBias": "wbull",
+      "conf": 95,
+      "inputs": {
+        "cotLongPct": 47.4,
+        "cotLongPct6w": 35.7,
+        "cotDelta6w": 12,
+        "cotDLong": 2692,
+        "cotDShort": -1554,
+        "tqConsistent": 5,
+        "cotNetPosition": -4035,
+        "cotPercentile3y": 98,
+        "cotModels": {
+          "legacy": {
+            "longPct": 47.4,
+            "longPct6wAgo": 35.7,
+            "deltaPct6w": 12,
+            "dLong": 2692,
+            "dShort": -1554,
+            "tqConsistent": 5,
+            "netPosition": -4035,
+            "percentile3y": 98,
+            "historyWeeks": 160,
+            "reportDate": "2026-11-24"
+          },
+          "levFunds": {
+            "longPct": 25.1,
+            "longPct6wAgo": 28.5,
+            "deltaPct6w": -3,
+            "dLong": 1930,
+            "dShort": -1031,
+            "tqConsistent": 4,
+            "netPosition": -16802,
+            "percentile3y": 7,
+            "historyWeeks": 160,
+            "reportDate": "2026-11-24"
+          },
+          "assetMgr": {
+            "longPct": 43.4,
+            "longPct6wAgo": 29.5,
+            "deltaPct6w": 14,
+            "dLong": 13,
+            "dShort": -1637,
+            "tqConsistent": 5,
+            "netPosition": -9554,
+            "percentile3y": 91,
+            "historyWeeks": 160,
+            "reportDate": "2026-11-24"
+          }
+        },
+        "lfAmDivergence": {
+          "lfDelta": -3,
+          "amDelta": 14,
+          "opposed": true,
+          "gap": 17
+        },
+        "heatmapPercent": 50,
+        "heatmapCoverage": 0.9,
+        "newsImpulse": 15,
+        "newsContrib": [
+          {
+            "item": {
+              "ccy": "CHF",
+              "type": "RETAIL_SALES",
+              "eventName": "Retail Sales MoM (Oct)",
+              "impact": "high",
+              "actual": 1.2,
+              "forecast": -0.4,
+              "previous": -0.3,
+              "date": "2026-12-01 07:30:00",
+              "daysAgo": 1,
+              "surpriseDiff": 1.6,
+              "impulseBase": 10,
+              "impulse": 7.5,
+              "decay": 0.75
+            },
+            "pts": 7.5
+          },
+          {
+            "item": {
+              "ccy": "CHF",
+              "type": "RETAIL_SALES",
+              "eventName": "Retail Sales YoY (Oct)",
+              "impact": "high",
+              "actual": 3.8,
+              "forecast": 0.5,
+              "previous": 2,
+              "date": "2026-12-01 07:30:00",
+              "daysAgo": 1,
+              "surpriseDiff": 3.3,
+              "impulseBase": 10,
+              "impulse": 7.5,
+              "decay": 0.75
+            },
+            "pts": 7.5
+          }
+        ],
+        "cotBias": "Bullish",
+        "weeklyBias": "Bullish",
+        "heatmapBias": "Neutral",
+        "tqBias": "Strong",
+        "cotMomentumScore": 19,
+        "cotLevelScore": 45,
+        "cotDeltaScore": 30,
+        "cotTqFactor": 0.9166666666666667
+      },
+      "score": 58,
+      "bias": "wbull",
+      "coverage": 0.9,
+      "heatmap": 50,
+      "cot_longPct": 47.4,
+      "cot_deltaPct6w": 12,
+      "cot_tq": 5
+    },
+    "CAD": {
+      "cotScore": 20,
+      "tqScore": 3,
+      "weeklyScore": 30,
+      "heatmapScore": -5,
+      "newsScore": 7,
+      "penalty": -5,
+      "finalScore": 55,
+      "finalBias": "wbull",
+      "conf": 75,
+      "inputs": {
+        "cotLongPct": 43.2,
+        "cotLongPct6w": 32.8,
+        "cotDelta6w": 10,
+        "cotDLong": 154,
+        "cotDShort": -9923,
+        "tqConsistent": 4,
+        "cotNetPosition": -34971,
+        "cotPercentile3y": 83,
+        "cotModels": {
+          "legacy": {
+            "longPct": 43.2,
+            "longPct6wAgo": 32.8,
+            "deltaPct6w": 10,
+            "dLong": 154,
+            "dShort": -9923,
+            "tqConsistent": 4,
+            "netPosition": -34971,
+            "percentile3y": 83,
+            "historyWeeks": 160,
+            "reportDate": "2026-11-24"
+          },
+          "levFunds": {
+            "longPct": 25.2,
+            "longPct6wAgo": 17.5,
+            "deltaPct6w": 8,
+            "dLong": 2799,
+            "dShort": 2478,
+            "tqConsistent": 5,
+            "netPosition": -71797,
+            "percentile3y": 30,
+            "historyWeeks": 160,
+            "reportDate": "2026-11-24"
+          },
+          "assetMgr": {
+            "longPct": 52,
+            "longPct6wAgo": 43.5,
+            "deltaPct6w": 9,
+            "dLong": -6234,
+            "dShort": -9860,
+            "tqConsistent": 4,
+            "netPosition": 8991,
+            "percentile3y": 88,
+            "historyWeeks": 160,
+            "reportDate": "2026-11-24"
+          }
+        },
+        "lfAmDivergence": {
+          "lfDelta": 8,
+          "amDelta": 9,
+          "opposed": false,
+          "gap": 1
+        },
+        "heatmapPercent": 43,
+        "heatmapCoverage": 0.898,
+        "newsImpulse": 7,
+        "newsContrib": [
+          {
+            "item": {
+              "ccy": "CAD",
+              "type": "GDP",
+              "eventName": "GDP Growth Annualized (Q3)",
+              "impact": "high",
+              "actual": 2.2,
+              "forecast": 1.5,
+              "previous": 4.1,
+              "date": "2026-11-30 13:30:00",
+              "daysAgo": 2,
+              "surpriseDiff": 0.7,
+              "impulseBase": 10,
+              "impulse": 5,
+              "decay": 0.5
+            },
+            "pts": 5
+          },
+          {
+            "item": {
+              "ccy": "CAD",
+              "type": "GDP",
+              "eventName": "GDP Growth Rate QoQ (Q3)",
+              "impact": "high",
+              "actual": 0.5,
+              "forecast": 0.3,
+              "previous": 1,
+              "date": "2026-11-30 13:30:00",
+              "daysAgo": 2,
+              "surpriseDiff": 0.2,
+              "impulseBase": 3.33,
+              "impulse": 1.67,
+              "decay": 0.5
+            },
+            "pts": 1.67
+          }
+        ],
+        "cotBias": "Bullish",
+        "weeklyBias": "Bullish",
+        "heatmapBias": "Bearish",
+        "tqBias": "Strong",
+        "cotMomentumScore": 13,
+        "cotLevelScore": 26,
+        "cotDeltaScore": 25,
+        "cotTqFactor": 0.8333333333333333
+      },
+      "score": 55,
+      "bias": "wbull",
+      "coverage": 0.898,
+      "heatmap": 43,
+      "cot_longPct": 43.2,
+      "cot_deltaPct6w": 10,
+      "cot_tq": 4
+    },
+    "AUD": {
+      "cotScore": -18,
+      "tqScore": -4,
+      "weeklyScore": -20,
+      "heatmapScore": 5,
+      "newsScore": -3,
+      "penalty": 0,
+      "finalScore": -40,
+      "finalBias": "wbear",
+      "conf": 95,
+      "inputs": {
+        "cotLongPct": 22.6,
+        "cotLongPct6w": 31.3,
+        "cotDelta6w": -9,
+        "cotDLong": -4619,
+        "cotDShort": -1851,
+        "tqConsistent": 5,
+        "cotNetPosition": -184828,
+        "cotPercentile3y": 0,
+        "cotModels": {
+          "legacy": {
+            "longPct": 22.6,
+            "longPct6wAgo": 31.3,
+            "deltaPct6w": -9,
+            "dLong": -4619,
+            "dShort": -1851,
+            "tqConsistent": 5,
+            "netPosition": -184828,
+            "percentile3y": 0,
+            "historyWeeks": 160,
+            "reportDate": "2026-11-24"
+          },
+          "levFunds": {
+            "longPct": 65.5,
+            "longPct6wAgo": 70.3,
+            "deltaPct6w": -5,
+            "dLong": -4470,
+            "dShort": -2470,
+            "tqConsistent": 4,
+            "netPosition": 35980,
+            "percentile3y": 74,
+            "historyWeeks": 160,
+            "reportDate": "2026-11-24"
+          },
+          "assetMgr": {
+            "longPct": 21.6,
+            "longPct6wAgo": 29.6,
+            "deltaPct6w": -8,
+            "dLong": 2505,
+            "dShort": -2939,
+            "tqConsistent": 4,
+            "netPosition": -177281,
+            "percentile3y": 1,
+            "historyWeeks": 160,
+            "reportDate": "2026-11-24"
+          }
+        },
+        "lfAmDivergence": {
+          "lfDelta": -5,
+          "amDelta": -8,
+          "opposed": false,
+          "gap": 3
+        },
+        "heatmapPercent": 51,
+        "heatmapCoverage": 0.825,
+        "newsImpulse": -3,
+        "newsContrib": [
+          {
+            "item": {
+              "ccy": "AUD",
+              "type": "GDP",
+              "eventName": "GDP Growth Rate QoQ (Q3)",
+              "impact": "high",
+              "actual": 0.3,
+              "forecast": 0.5,
+              "previous": 0.5,
+              "date": "2026-12-02 00:30:00",
+              "daysAgo": 0,
+              "surpriseDiff": -0.2,
+              "impulseBase": -3.33,
+              "impulse": -3.33,
+              "decay": 1
+            },
+            "pts": -3.33
+          }
+        ],
+        "cotBias": "Bearish",
+        "weeklyBias": "Bearish",
+        "heatmapBias": "Neutral",
+        "tqBias": "Strong",
+        "cotMomentumScore": -15,
+        "cotLevelScore": -77,
+        "cotDeltaScore": -22.5,
+        "cotTqFactor": 0.9166666666666667
+      },
+      "score": -40,
+      "bias": "wbear",
+      "coverage": 0.825,
+      "heatmap": 51,
+      "cot_longPct": 22.6,
+      "cot_deltaPct6w": -9,
+      "cot_tq": 5
+    },
+    "NZD": {
+      "cotScore": -14,
+      "tqScore": -3,
+      "weeklyScore": 10,
+      "heatmapScore": -5,
+      "newsScore": 0,
+      "penalty": 0,
+      "finalScore": -12,
+      "finalBias": "neut",
+      "conf": 80,
+      "inputs": {
+        "cotLongPct": 18.9,
+        "cotLongPct6w": 25.6,
+        "cotDelta6w": -7,
+        "cotDLong": 1975,
+        "cotDShort": 1944,
+        "tqConsistent": 4,
+        "cotNetPosition": -63214,
+        "cotPercentile3y": 2,
+        "cotModels": {
+          "legacy": {
+            "longPct": 18.9,
+            "longPct6wAgo": 25.6,
+            "deltaPct6w": -7,
+            "dLong": 1975,
+            "dShort": 1944,
+            "tqConsistent": 4,
+            "netPosition": -63214,
+            "percentile3y": 2,
+            "historyWeeks": 160,
+            "reportDate": "2026-11-24"
+          },
+          "levFunds": {
+            "longPct": 28.5,
+            "longPct6wAgo": 37.6,
+            "deltaPct6w": -9,
+            "dLong": 1563,
+            "dShort": -960,
+            "tqConsistent": 3,
+            "netPosition": -21072,
+            "percentile3y": 12,
+            "historyWeeks": 160,
+            "reportDate": "2026-11-24"
+          },
+          "assetMgr": {
+            "longPct": 14.9,
+            "longPct6wAgo": 17.7,
+            "deltaPct6w": -3,
+            "dLong": -304,
+            "dShort": 3782,
+            "tqConsistent": 4,
+            "netPosition": -51610,
+            "percentile3y": 6,
+            "historyWeeks": 160,
+            "reportDate": "2026-11-24"
+          }
+        },
+        "lfAmDivergence": {
+          "lfDelta": -9,
+          "amDelta": -3,
+          "opposed": false,
+          "gap": 6
+        },
+        "heatmapPercent": 48,
+        "heatmapCoverage": 0.734,
+        "newsImpulse": 0,
+        "newsContrib": [],
+        "cotBias": "Bearish",
+        "weeklyBias": "Bullish",
+        "heatmapBias": "Neutral",
+        "tqBias": "Strong",
+        "cotMomentumScore": -7,
+        "cotLevelScore": -79,
+        "cotDeltaScore": -17.5,
+        "cotTqFactor": 0.8333333333333333
+      },
+      "score": -12,
+      "bias": "neut",
+      "coverage": 0.734,
+      "heatmap": 48,
+      "cot_longPct": 18.9,
+      "cot_deltaPct6w": -7,
+      "cot_tq": 4
+    },
+    "XAU": {
+      "cotScore": -10,
+      "tqScore": -4,
+      "weeklyScore": -20,
+      "heatmapScore": -10,
+      "newsScore": 0,
+      "penalty": 0,
+      "finalScore": -44,
+      "finalBias": "wbear",
+      "conf": 95,
+      "inputs": {
+        "cotLongPct": 81.7,
+        "cotLongPct6w": 86.8,
+        "cotDelta6w": -5,
+        "cotDLong": -7344,
+        "cotDShort": 1439,
+        "tqConsistent": 5,
+        "cotNetPosition": 157349,
+        "cotPercentile3y": 4,
+        "cotModels": {
+          "legacy": {
+            "longPct": 81.7,
+            "longPct6wAgo": 86.8,
+            "deltaPct6w": -5,
+            "dLong": -7344,
+            "dShort": 1439,
+            "tqConsistent": 5,
+            "netPosition": 157349,
+            "percentile3y": 4,
+            "historyWeeks": 160,
+            "reportDate": "2026-11-24"
+          }
+        },
+        "lfAmDivergence": null,
+        "heatmapPercent": 33,
+        "heatmapCoverage": null,
+        "newsImpulse": 0,
+        "newsContrib": [],
+        "cotBias": "Bearish",
+        "weeklyBias": "Bearish",
+        "heatmapBias": "Bearish",
+        "tqBias": "Strong",
+        "cotMomentumScore": -10,
+        "cotLevelScore": -14,
+        "cotDeltaScore": -12.5,
+        "cotTqFactor": 0.9166666666666667
+      },
+      "score": -44,
+      "bias": "wbear",
+      "coverage": null,
+      "heatmap": 33,
+      "cot_longPct": 81.7,
+      "cot_deltaPct6w": -5,
+      "cot_tq": 5
+    }
+  },
+  "pairs": {
+    "AUDJPY": {
+      "base": "AUD",
+      "quote": "JPY",
+      "finalScore": -98,
+      "spread": -98,
+      "finalBias": "bear",
+      "confidence": 88,
+      "alignment": "Aligned",
+      "quality": "moderate",
+      "conflictCount": 1,
+      "baseScore": -40,
+      "quoteScore": 58,
+      "baseBias": "wbear",
+      "quoteBias": "wbull",
+      "outcome": null
+    },
+    "AUDCHF": {
+      "base": "AUD",
+      "quote": "CHF",
+      "finalScore": -98,
+      "spread": -98,
+      "finalBias": "bear",
+      "confidence": 90,
+      "alignment": "Aligned",
+      "quality": "moderate",
+      "conflictCount": 1,
+      "baseScore": -40,
+      "quoteScore": 58,
+      "baseBias": "wbear",
+      "quoteBias": "wbull",
+      "outcome": null
+    },
+    "AUDCAD": {
+      "base": "AUD",
+      "quote": "CAD",
+      "finalScore": -95,
+      "spread": -95,
+      "finalBias": "bear",
+      "confidence": 60,
+      "alignment": "Aligned",
+      "quality": "moderate",
+      "conflictCount": 2,
+      "baseScore": -40,
+      "quoteScore": 55,
+      "baseBias": "wbear",
+      "quoteBias": "wbull",
+      "outcome": null
+    },
+    "GBPAUD": {
+      "base": "GBP",
+      "quote": "AUD",
+      "finalScore": 78,
+      "spread": 78,
+      "finalBias": "bull",
+      "confidence": 90,
+      "alignment": "Aligned",
+      "quality": "good",
+      "conflictCount": 0,
+      "baseScore": 38,
+      "quoteScore": -40,
+      "baseBias": "wbull",
+      "quoteBias": "wbear",
+      "outcome": null
+    },
+    "USDJPY": {
+      "base": "USD",
+      "quote": "JPY",
+      "finalScore": -70,
+      "spread": -70,
+      "finalBias": "bear",
+      "confidence": 73,
+      "alignment": "Aligned",
+      "quality": "moderate",
+      "conflictCount": 1,
+      "baseScore": -12,
+      "quoteScore": 58,
+      "baseBias": "neut",
+      "quoteBias": "wbull",
+      "outcome": null
+    },
+    "USDCHF": {
+      "base": "USD",
+      "quote": "CHF",
+      "finalScore": -70,
+      "spread": -70,
+      "finalBias": "bear",
+      "confidence": 75,
+      "alignment": "Aligned",
+      "quality": "moderate",
+      "conflictCount": 1,
+      "baseScore": -12,
+      "quoteScore": 58,
+      "baseBias": "neut",
+      "quoteBias": "wbull",
+      "outcome": null
+    },
+    "NZDJPY": {
+      "base": "NZD",
+      "quote": "JPY",
+      "finalScore": -70,
+      "spread": -70,
+      "finalBias": "bear",
+      "confidence": 85,
+      "alignment": "Aligned",
+      "quality": "good",
+      "conflictCount": 0,
+      "baseScore": -12,
+      "quoteScore": 58,
+      "baseBias": "neut",
+      "quoteBias": "wbull",
+      "outcome": null
+    },
+    "NZDCHF": {
+      "base": "NZD",
+      "quote": "CHF",
+      "finalScore": -70,
+      "spread": -70,
+      "finalBias": "bear",
+      "confidence": 88,
+      "alignment": "Aligned",
+      "quality": "good",
+      "conflictCount": 0,
+      "baseScore": -12,
+      "quoteScore": 58,
+      "baseBias": "neut",
+      "quoteBias": "wbull",
+      "outcome": null
+    },
+    "USDCAD": {
+      "base": "USD",
+      "quote": "CAD",
+      "finalScore": -67,
+      "spread": -67,
+      "finalBias": "bear",
+      "confidence": 45,
+      "alignment": "Aligned",
+      "quality": "moderate",
+      "conflictCount": 2,
+      "baseScore": -12,
+      "quoteScore": 55,
+      "baseBias": "neut",
+      "quoteBias": "wbull",
+      "outcome": null
+    },
+    "NZDCAD": {
+      "base": "NZD",
+      "quote": "CAD",
+      "finalScore": -67,
+      "spread": -67,
+      "finalBias": "bear",
+      "confidence": 73,
+      "alignment": "Aligned",
+      "quality": "moderate",
+      "conflictCount": 1,
+      "baseScore": -12,
+      "quoteScore": 55,
+      "baseBias": "neut",
+      "quoteBias": "wbull",
+      "outcome": null
+    },
+    "GBPUSD": {
+      "base": "GBP",
+      "quote": "USD",
+      "finalScore": 50,
+      "spread": 50,
+      "finalBias": "wbull",
+      "confidence": 75,
+      "alignment": "Aligned",
+      "quality": "moderate",
+      "conflictCount": 0,
+      "baseScore": 38,
+      "quoteScore": -12,
+      "baseBias": "wbull",
+      "quoteBias": "neut",
+      "outcome": null
+    },
+    "EURJPY": {
+      "base": "EUR",
+      "quote": "JPY",
+      "finalScore": -50,
+      "spread": -50,
+      "finalBias": "wbear",
+      "confidence": 80,
+      "alignment": "Opposed",
+      "quality": "moderate",
+      "conflictCount": 0,
+      "baseScore": 8,
+      "quoteScore": 58,
+      "baseBias": "neut",
+      "quoteBias": "wbull",
+      "outcome": null
+    },
+    "EURCHF": {
+      "base": "EUR",
+      "quote": "CHF",
+      "finalScore": -50,
+      "spread": -50,
+      "finalBias": "wbear",
+      "confidence": 83,
+      "alignment": "Opposed",
+      "quality": "moderate",
+      "conflictCount": 0,
+      "baseScore": 8,
+      "quoteScore": 58,
+      "baseBias": "neut",
+      "quoteBias": "wbull",
+      "outcome": null
+    },
+    "GBPNZD": {
+      "base": "GBP",
+      "quote": "NZD",
+      "finalScore": 50,
+      "spread": 50,
+      "finalBias": "wbull",
+      "confidence": 83,
+      "alignment": "Aligned",
+      "quality": "moderate",
+      "conflictCount": 0,
+      "baseScore": 38,
+      "quoteScore": -12,
+      "baseBias": "wbull",
+      "quoteBias": "neut",
+      "outcome": null
+    },
+    "EURAUD": {
+      "base": "EUR",
+      "quote": "AUD",
+      "finalScore": 48,
+      "spread": 48,
+      "finalBias": "wbull",
+      "confidence": 58,
+      "alignment": "Aligned",
+      "quality": "moderate",
+      "conflictCount": 2,
+      "baseScore": 8,
+      "quoteScore": -40,
+      "baseBias": "neut",
+      "quoteBias": "wbear",
+      "outcome": null
+    },
+    "EURCAD": {
+      "base": "EUR",
+      "quote": "CAD",
+      "finalScore": -47,
+      "spread": -47,
+      "finalBias": "wbear",
+      "confidence": 73,
+      "alignment": "Opposed",
+      "quality": "moderate",
+      "conflictCount": 0,
+      "baseScore": 8,
+      "quoteScore": 55,
+      "baseBias": "neut",
+      "quoteBias": "wbull",
+      "outcome": null
+    },
+    "XAUUSD": {
+      "base": "XAU",
+      "quote": "USD",
+      "finalScore": -32,
+      "spread": -32,
+      "finalBias": "wbear",
+      "confidence": 80,
+      "alignment": "Opposed",
+      "quality": "moderate",
+      "conflictCount": 0,
+      "baseScore": -44,
+      "quoteScore": -12,
+      "baseBias": "wbear",
+      "quoteBias": "neut",
+      "outcome": null
+    },
+    "EURGBP": {
+      "base": "EUR",
+      "quote": "GBP",
+      "finalScore": -30,
+      "spread": -30,
+      "finalBias": "wbear",
+      "confidence": 78,
+      "alignment": "Opposed",
+      "quality": "watch",
+      "conflictCount": 0,
+      "baseScore": 8,
+      "quoteScore": 38,
+      "baseBias": "neut",
+      "quoteBias": "wbull",
+      "outcome": null
+    },
+    "AUDUSD": {
+      "base": "AUD",
+      "quote": "USD",
+      "finalScore": -28,
+      "spread": -28,
+      "finalBias": "wbear",
+      "confidence": 50,
+      "alignment": "Opposed",
+      "quality": "watch",
+      "conflictCount": 1,
+      "baseScore": -40,
+      "quoteScore": -12,
+      "baseBias": "wbear",
+      "quoteBias": "neut",
+      "outcome": null
+    },
+    "AUDNZD": {
+      "base": "AUD",
+      "quote": "NZD",
+      "finalScore": -28,
+      "spread": -28,
+      "finalBias": "wbear",
+      "confidence": 38,
+      "alignment": "Opposed",
+      "quality": "watch",
+      "conflictCount": 2,
+      "baseScore": -40,
+      "quoteScore": -12,
+      "baseBias": "wbear",
+      "quoteBias": "neut",
+      "outcome": null
+    },
+    "EURUSD": {
+      "base": "EUR",
+      "quote": "USD",
+      "finalScore": 20,
+      "spread": 20,
+      "finalBias": "noedge",
+      "confidence": 30,
+      "alignment": "Aligned",
+      "quality": "watch",
+      "conflictCount": 2,
+      "baseScore": 8,
+      "quoteScore": -12,
+      "baseBias": "neut",
+      "quoteBias": "neut",
+      "outcome": null
+    },
+    "GBPJPY": {
+      "base": "GBP",
+      "quote": "JPY",
+      "finalScore": -20,
+      "spread": -20,
+      "finalBias": "noedge",
+      "confidence": 63,
+      "alignment": "Opposed",
+      "quality": "watch",
+      "conflictCount": 0,
+      "baseScore": 38,
+      "quoteScore": 58,
+      "baseBias": "wbull",
+      "quoteBias": "wbull",
+      "outcome": null
+    },
+    "EURNZD": {
+      "base": "EUR",
+      "quote": "NZD",
+      "finalScore": 20,
+      "spread": 20,
+      "finalBias": "noedge",
+      "confidence": 30,
+      "alignment": "Aligned",
+      "quality": "watch",
+      "conflictCount": 2,
+      "baseScore": 8,
+      "quoteScore": -12,
+      "baseBias": "neut",
+      "quoteBias": "neut",
+      "outcome": null
+    },
+    "GBPCHF": {
+      "base": "GBP",
+      "quote": "CHF",
+      "finalScore": -20,
+      "spread": -20,
+      "finalBias": "noedge",
+      "confidence": 65,
+      "alignment": "Opposed",
+      "quality": "watch",
+      "conflictCount": 0,
+      "baseScore": 38,
+      "quoteScore": 58,
+      "baseBias": "wbull",
+      "quoteBias": "wbull",
+      "outcome": null
+    },
+    "GBPCAD": {
+      "base": "GBP",
+      "quote": "CAD",
+      "finalScore": -17,
+      "spread": -17,
+      "finalBias": "noedge",
+      "confidence": 55,
+      "alignment": "Opposed",
+      "quality": "watch",
+      "conflictCount": 0,
+      "baseScore": 38,
+      "quoteScore": 55,
+      "baseBias": "wbull",
+      "quoteBias": "wbull",
+      "outcome": null
+    },
+    "CADJPY": {
+      "base": "CAD",
+      "quote": "JPY",
+      "finalScore": -3,
+      "spread": -3,
+      "finalBias": "noedge",
+      "confidence": 53,
+      "alignment": "Opposed",
+      "quality": "watch",
+      "conflictCount": 1,
+      "baseScore": 55,
+      "quoteScore": 58,
+      "baseBias": "wbull",
+      "quoteBias": "wbull",
+      "outcome": null
+    },
+    "CADCHF": {
+      "base": "CAD",
+      "quote": "CHF",
+      "finalScore": -3,
+      "spread": -3,
+      "finalBias": "noedge",
+      "confidence": 60,
+      "alignment": "Opposed",
+      "quality": "watch",
+      "conflictCount": 0,
+      "baseScore": 55,
+      "quoteScore": 58,
+      "baseBias": "wbull",
+      "quoteBias": "wbull",
+      "outcome": null
+    },
+    "NZDUSD": {
+      "base": "NZD",
+      "quote": "USD",
+      "finalScore": 0,
+      "spread": 0,
+      "finalBias": "noedge",
+      "confidence": 48,
+      "alignment": "Opposed",
+      "quality": "watch",
+      "conflictCount": 0,
+      "baseScore": -12,
+      "quoteScore": -12,
+      "baseBias": "neut",
+      "quoteBias": "neut",
+      "outcome": null
+    },
+    "CHFJPY": {
+      "base": "CHF",
+      "quote": "JPY",
+      "finalScore": 0,
+      "spread": 0,
+      "finalBias": "noedge",
+      "confidence": 63,
+      "alignment": "Opposed",
+      "quality": "watch",
+      "conflictCount": 1,
+      "baseScore": 58,
+      "quoteScore": 58,
+      "baseBias": "wbull",
+      "quoteBias": "wbull",
+      "outcome": null
+    }
+  },
+  "gold": {
+    "finalScore": -34,
+    "heatmap": 33,
+    "bias": "bear",
+    "macroScore": -100,
+    "macroSig": "bearish",
+    "cotScore": 33,
+    "cotSig": "bullish"
+  },
+  "fundamentals": {
+    "USD": {
+      "bias": "bull",
+      "heatmap": 72,
+      "macro_score": 44,
+      "bull_count": 6,
+      "bear_count": 1,
+      "coverage": 1.0,
+      "categories": [
+        {
+          "category": "GDP",
+          "label": "GDP Growth",
+          "signal": "bullish",
+          "signal_value": 1.0
+        },
+        {
+          "category": "CPI",
+          "label": "Inflation",
+          "signal": "bullish",
+          "signal_value": 0.24
+        },
+        {
+          "category": "EMPLOYMENT",
+          "label": "Employment",
+          "signal": "bullish",
+          "signal_value": 0.603
+        },
+        {
+          "category": "GROWTH",
+          "label": "Growth / Investment",
+          "signal": "neutral",
+          "signal_value": -0.114
+        },
+        {
+          "category": "PMI_MFG",
+          "label": "PMI Manufacturing",
+          "signal": "bullish",
+          "signal_value": 0.19
+        },
+        {
+          "category": "PMI_SVC",
+          "label": "PMI Services",
+          "signal": "bearish",
+          "signal_value": -0.19
+        },
+        {
+          "category": "RETAIL",
+          "label": "Retail Sales",
+          "signal": "neutral",
+          "signal_value": 0.0
+        },
+        {
+          "category": "RATES",
+          "label": "Interest Rate / Wages",
+          "signal": "neutral",
+          "signal_value": -0.125
+        },
+        {
+          "category": "PPI",
+          "label": "PPI",
+          "signal": "neutral",
+          "signal_value": 0.0
+        },
+        {
+          "category": "CONFIDENCE",
+          "label": "Confidence / Sentiment",
+          "signal": "bullish",
+          "signal_value": 0.9
+        },
+        {
+          "category": "COMMUNICATION",
+          "label": "Central Bank Communication",
+          "signal": "bullish",
+          "signal_value": 1.0
+        }
+      ]
+    },
+    "EUR": {
+      "bias": "wbear",
+      "heatmap": 39,
+      "macro_score": -21,
+      "bull_count": 2,
+      "bear_count": 2,
+      "coverage": 0.98,
+      "categories": [
+        {
+          "category": "GDP",
+          "label": "GDP Growth",
+          "signal": "neutral",
+          "signal_value": 0.0
+        },
+        {
+          "category": "CPI",
+          "label": "Inflation",
+          "signal": "bearish",
+          "signal_value": -0.815
+        },
+        {
+          "category": "EMPLOYMENT",
+          "label": "Employment",
+          "signal": "neutral",
+          "signal_value": -0.133
+        },
+        {
+          "category": "GROWTH",
+          "label": "Growth / Investment",
+          "signal": "neutral",
+          "signal_value": 0.0
+        },
+        {
+          "category": "PMI_MFG",
+          "label": "PMI Manufacturing",
+          "signal": "neutral",
+          "signal_value": 0.143
+        },
+        {
+          "category": "PMI_SVC",
+          "label": "PMI Services",
+          "signal": "neutral",
+          "signal_value": -0.044
+        },
+        {
+          "category": "RETAIL",
+          "label": "Retail Sales",
+          "signal": "bearish",
+          "signal_value": -0.44
+        },
+        {
+          "category": "RATES",
+          "label": "Interest Rate / Wages",
+          "signal": "bullish",
+          "signal_value": 0.212
+        },
+        {
+          "category": "PPI",
+          "label": "PPI",
+          "signal": "bullish",
+          "signal_value": 0.474
+        },
+        {
+          "category": "CONFIDENCE",
+          "label": "Confidence / Sentiment",
+          "signal": "neutral",
+          "signal_value": -0.024
+        }
+      ]
+    },
+    "GBP": {
+      "bias": "wbull",
+      "heatmap": 64,
+      "macro_score": 28,
+      "bull_count": 4,
+      "bear_count": 1,
+      "coverage": 1.0,
+      "categories": [
+        {
+          "category": "GDP",
+          "label": "GDP Growth",
+          "signal": "neutral",
+          "signal_value": 0.0
+        },
+        {
+          "category": "CPI",
+          "label": "Inflation",
+          "signal": "bearish",
+          "signal_value": -0.185
+        },
+        {
+          "category": "EMPLOYMENT",
+          "label": "Employment",
+          "signal": "bullish",
+          "signal_value": 0.733
+        },
+        {
+          "category": "GROWTH",
+          "label": "Growth / Investment",
+          "signal": "bullish",
+          "signal_value": 0.261
+        },
+        {
+          "category": "PMI_MFG",
+          "label": "PMI Manufacturing",
+          "signal": "neutral",
+          "signal_value": 0.143
+        },
+        {
+          "category": "PMI_SVC",
+          "label": "PMI Services",
+          "signal": "neutral",
+          "signal_value": -0.098
+        },
+        {
+          "category": "RETAIL",
+          "label": "Retail Sales",
+          "signal": "bullish",
+          "signal_value": 0.52
+        },
+        {
+          "category": "RATES",
+          "label": "Interest Rate / Wages",
+          "signal": "bullish",
+          "signal_value": 0.5
+        },
+        {
+          "category": "PPI",
+          "label": "PPI",
+          "signal": "neutral",
+          "signal_value": -0.105
+        },
+        {
+          "category": "CONFIDENCE",
+          "label": "Confidence / Sentiment",
+          "signal": "neutral",
+          "signal_value": 0.003
+        },
+        {
+          "category": "COMMUNICATION",
+          "label": "Central Bank Communication",
+          "signal": "neutral",
+          "signal_value": 0.0
+        }
+      ]
+    },
+    "JPY": {
+      "bias": "neut",
+      "heatmap": 51,
+      "macro_score": 1,
+      "bull_count": 3,
+      "bear_count": 1,
+      "coverage": 0.98,
+      "categories": [
+        {
+          "category": "GDP",
+          "label": "GDP Growth",
+          "signal": "neutral",
+          "signal_value": 0.0
+        },
+        {
+          "category": "CPI",
+          "label": "Inflation",
+          "signal": "bullish",
+          "signal_value": 0.407
+        },
+        {
+          "category": "EMPLOYMENT",
+          "label": "Employment",
+          "signal": "neutral",
+          "signal_value": 0.0
+        },
+        {
+          "category": "GROWTH",
+          "label": "Growth / Investment",
+          "signal": "bearish",
+          "signal_value": -1.0
+        },
+        {
+          "category": "PMI_MFG",
+          "label": "PMI Manufacturing",
+          "signal": "neutral",
+          "signal_value": 0.143
+        },
+        {
+          "category": "PMI_SVC",
+          "label": "PMI Services",
+          "signal": "neutral",
+          "signal_value": 0.135
+        },
+        {
+          "category": "RETAIL",
+          "label": "Retail Sales",
+          "signal": "bullish",
+          "signal_value": 0.36
+        },
+        {
+          "category": "RATES",
+          "label": "Interest Rate / Wages",
+          "signal": "neutral",
+          "signal_value": 0.0
+        },
+        {
+          "category": "PPI",
+          "label": "PPI",
+          "signal": "bullish",
+          "signal_value": 0.316
+        },
+        {
+          "category": "CONFIDENCE",
+          "label": "Confidence / Sentiment",
+          "signal": "neutral",
+          "signal_value": -0.011
+        }
+      ]
+    },
+    "CHF": {
+      "bias": "neut",
+      "heatmap": 50,
+      "macro_score": 1,
+      "bull_count": 3,
+      "bear_count": 2,
+      "coverage": 0.9,
+      "categories": [
+        {
+          "category": "GDP",
+          "label": "GDP Growth",
+          "signal": "neutral",
+          "signal_value": 0.0
+        },
+        {
+          "category": "CPI",
+          "label": "Inflation",
+          "signal": "bullish",
+          "signal_value": 0.333
+        },
+        {
+          "category": "EMPLOYMENT",
+          "label": "Employment",
+          "signal": "neutral",
+          "signal_value": 0.0
+        },
+        {
+          "category": "GROWTH",
+          "label": "Growth / Investment",
+          "signal": "bearish",
+          "signal_value": -1.0
+        },
+        {
+          "category": "PMI_MFG",
+          "label": "PMI Manufacturing",
+          "signal": "neutral",
+          "signal_value": 0.143
+        },
+        {
+          "category": "RETAIL",
+          "label": "Retail Sales",
+          "signal": "bullish",
+          "signal_value": 0.64
+        },
+        {
+          "category": "RATES",
+          "label": "Interest Rate / Wages",
+          "signal": "neutral",
+          "signal_value": 0.0
+        },
+        {
+          "category": "PPI",
+          "label": "PPI",
+          "signal": "bullish",
+          "signal_value": 0.579
+        },
+        {
+          "category": "CONFIDENCE",
+          "label": "Confidence / Sentiment",
+          "signal": "bearish",
+          "signal_value": -0.563
+        }
+      ]
+    },
+    "CAD": {
+      "bias": "wbear",
+      "heatmap": 43,
+      "macro_score": -13,
+      "bull_count": 3,
+      "bear_count": 6,
+      "coverage": 0.898,
+      "categories": [
+        {
+          "category": "GDP",
+          "label": "GDP Growth",
+          "signal": "bullish",
+          "signal_value": 0.333
+        },
+        {
+          "category": "CPI",
+          "label": "Inflation",
+          "signal": "bearish",
+          "signal_value": -0.481
+        },
+        {
+          "category": "EMPLOYMENT",
+          "label": "Employment",
+          "signal": "bearish",
+          "signal_value": -0.633
+        },
+        {
+          "category": "PMI_MFG",
+          "label": "PMI Manufacturing",
+          "signal": "bullish",
+          "signal_value": 0.238
+        },
+        {
+          "category": "PMI_SVC",
+          "label": "PMI Services",
+          "signal": "bearish",
+          "signal_value": -0.16
+        },
+        {
+          "category": "RETAIL",
+          "label": "Retail Sales",
+          "signal": "bearish",
+          "signal_value": -0.8
+        },
+        {
+          "category": "RATES",
+          "label": "Interest Rate / Wages",
+          "signal": "bullish",
+          "signal_value": 1.0
+        },
+        {
+          "category": "PPI",
+          "label": "PPI",
+          "signal": "bearish",
+          "signal_value": -1.0
+        },
+        {
+          "category": "CONFIDENCE",
+          "label": "Confidence / Sentiment",
+          "signal": "bearish",
+          "signal_value": -0.909
+        },
+        {
+          "category": "COMMODITY",
+          "label": "Commodity",
+          "signal": "neutral",
+          "signal_value": 0.0
+        }
+      ]
+    },
+    "AUD": {
+      "bias": "neut",
+      "heatmap": 51,
+      "macro_score": 3,
+      "bull_count": 4,
+      "bear_count": 4,
+      "coverage": 0.825,
+      "categories": [
+        {
+          "category": "GDP",
+          "label": "GDP Growth",
+          "signal": "bearish",
+          "signal_value": -0.333
+        },
+        {
+          "category": "CPI",
+          "label": "Inflation",
+          "signal": "bullish",
+          "signal_value": 0.667
+        },
+        {
+          "category": "EMPLOYMENT",
+          "label": "Employment",
+          "signal": "bearish",
+          "signal_value": -0.867
+        },
+        {
+          "category": "PMI_MFG",
+          "label": "PMI Manufacturing",
+          "signal": "bullish",
+          "signal_value": 0.19
+        },
+        {
+          "category": "PMI_SVC",
+          "label": "PMI Services",
+          "signal": "bullish",
+          "signal_value": 0.264
+        },
+        {
+          "category": "RATES",
+          "label": "Interest Rate / Wages",
+          "signal": "bullish",
+          "signal_value": 1.0
+        },
+        {
+          "category": "PPI",
+          "label": "PPI",
+          "signal": "bearish",
+          "signal_value": -0.474
+        },
+        {
+          "category": "CONFIDENCE",
+          "label": "Confidence / Sentiment",
+          "signal": "bearish",
+          "signal_value": -0.211
+        },
+        {
+          "category": "COMMODITY",
+          "label": "Commodity",
+          "signal": "neutral",
+          "signal_value": 0.0
+        }
+      ]
+    },
+    "NZD": {
+      "bias": "neut",
+      "heatmap": 48,
+      "macro_score": -3,
+      "bull_count": 3,
+      "bear_count": 3,
+      "coverage": 0.734,
+      "categories": [
+        {
+          "category": "GDP",
+          "label": "GDP Growth",
+          "signal": "neutral",
+          "signal_value": 0.0
+        },
+        {
+          "category": "CPI",
+          "label": "Inflation",
+          "signal": "bearish",
+          "signal_value": -0.333
+        },
+        {
+          "category": "EMPLOYMENT",
+          "label": "Employment",
+          "signal": "bearish",
+          "signal_value": -0.267
+        },
+        {
+          "category": "RETAIL",
+          "label": "Retail Sales",
+          "signal": "bullish",
+          "signal_value": 0.68
+        },
+        {
+          "category": "RATES",
+          "label": "Interest Rate / Wages",
+          "signal": "neutral",
+          "signal_value": 0.0
+        },
+        {
+          "category": "PPI",
+          "label": "PPI",
+          "signal": "bearish",
+          "signal_value": -0.421
+        },
+        {
+          "category": "CONFIDENCE",
+          "label": "Confidence / Sentiment",
+          "signal": "bullish",
+          "signal_value": 0.738
+        },
+        {
+          "category": "COMMODITY",
+          "label": "Commodity",
+          "signal": "bullish",
+          "signal_value": 0.333
+        }
+      ]
+    }
+  },
+  "fundamentalsGeneratedAt": "2026-12-02T13:50:07.771536+00:00",
+  "schemaVersion": 2
+}

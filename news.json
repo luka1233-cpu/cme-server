@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T13:50:04.476089+00:00",
+  "generatedAt": "2026-12-03T09:52:24.376035+00:00",
   "daysBack": 7,
   "news": [
     {
@@ -11,11 +11,11 @@
       "forecast": 6.3,
       "previous": 6.4,
       "date": "2026-12-02 09:00:00",
-      "daysAgo": 0,
+      "daysAgo": 1,
       "surpriseDiff": 0.2,
       "impulseBase": -6.67,
-      "impulse": -6.67,
-      "decay": 1.0
+      "impulse": -5.0,
+      "decay": 0.75
     },
     {
       "ccy": "EUR",
@@ -26,11 +26,11 @@
       "forecast": 14.2,
       "previous": 43.128,
       "date": "2026-12-02 08:00:00",
-      "daysAgo": 0,
+      "daysAgo": 1,
       "surpriseDiff": -18.434,
       "impulseBase": -4.33,
-      "impulse": -4.33,
-      "decay": 1.0
+      "impulse": -3.25,
+      "decay": 0.75
     },
     {
       "ccy": "AUD",
@@ -41,11 +41,11 @@
       "forecast": 0.5,
       "previous": 0.5,
       "date": "2026-12-02 00:30:00",
-      "daysAgo": 0,
+      "daysAgo": 1,
       "surpriseDiff": -0.2,
       "impulseBase": -3.33,
-      "impulse": -3.33,
-      "decay": 1.0
+      "impulse": -2.5,
+      "decay": 0.75
     },
     {
       "ccy": "USD",
@@ -56,11 +56,11 @@
       "forecast": 55.0,
       "previous": 55.5,
       "date": "2026-12-01 15:00:00",
-      "daysAgo": 1,
+      "daysAgo": 2,
       "surpriseDiff": 0.4,
       "impulseBase": 4.44,
-      "impulse": 3.33,
-      "decay": 0.75
+      "impulse": 2.22,
+      "decay": 0.5
     },
     {
       "ccy": "USD",
@@ -71,11 +71,11 @@
       "forecast": 54.5,
       "previous": 54.9,
       "date": "2026-12-01 14:45:00",
-      "daysAgo": 1,
+      "daysAgo": 2,
       "surpriseDiff": -0.7,
       "impulseBase": -7.78,
-      "impulse": -5.83,
-      "decay": 0.75
+      "impulse": -3.89,
+      "decay": 0.5
     },
     {
       "ccy": "EUR",
@@ -86,11 +86,11 @@
       "forecast": 7.6,
       "previous": 8.0,
       "date": "2026-12-01 10:00:00",
-      "daysAgo": 1,
+      "daysAgo": 2,
       "surpriseDiff": 0.1,
       "impulseBase": -3.33,
-      "impulse": -2.5,
-      "decay": 0.75
+      "impulse": -1.67,
+      "decay": 0.5
     },
     {
       "ccy": "EUR",
@@ -101,26 +101,11 @@
       "forecast": 7.4,
       "previous": 7.3,
       "date": "2026-12-01 08:50:00",
-      "daysAgo": 1,
+      "daysAgo": 2,
       "surpriseDiff": 0.2,
       "impulseBase": -6.67,
-      "impulse": -5.0,
-      "decay": 0.75
-    },
-    {
-      "ccy": "CHF",
-      "type": "RETAIL_SALES",
-      "eventName": "Retail Sales MoM (Oct)",
-      "impact": "high",
-      "actual": 1.2,
-      "forecast": -0.4,
-      "previous": -0.3,
-      "date": "2026-12-01 07:30:00",
-      "daysAgo": 1,
-      "surpriseDiff": 1.6,
-      "impulseBase": 10.0,
-      "impulse": 7.5,
-      "decay": 0.75
+      "impulse": -3.33,
+      "decay": 0.5
     },
     {
       "ccy": "CHF",
@@ -131,23 +116,23 @@
       "forecast": 0.5,
       "previous": 2.0,
       "date": "2026-12-01 07:30:00",
-      "daysAgo": 1,
+      "daysAgo": 2,
       "surpriseDiff": 3.3,
       "impulseBase": 10.0,
-      "impulse": 7.5,
-      "decay": 0.75
+      "impulse": 5.0,
+      "decay": 0.5
     },
     {
-      "ccy": "CAD",
-      "type": "GDP",
-      "eventName": "GDP Growth Annualized (Q3)",
+      "ccy": "CHF",
+      "type": "RETAIL_SALES",
+      "eventName": "Retail Sales MoM (Oct)",
       "impact": "high",
-      "actual": 2.2,
-      "forecast": 1.5,
-      "previous": 4.1,
-      "date": "2026-11-30 13:30:00",
+      "actual": 1.2,
+      "forecast": -0.4,
+      "previous": -0.3,
+      "date": "2026-12-01 07:30:00",
       "daysAgo": 2,
-      "surpriseDiff": 0.7,
+      "surpriseDiff": 1.6,
       "impulseBase": 10.0,
       "impulse": 5.0,
       "decay": 0.5
@@ -161,11 +146,26 @@
       "forecast": 0.3,
       "previous": 1.0,
       "date": "2026-11-30 13:30:00",
-      "daysAgo": 2,
+      "daysAgo": 3,
       "surpriseDiff": 0.2,
       "impulseBase": 3.33,
-      "impulse": 1.67,
-      "decay": 0.5
+      "impulse": 0.83,
+      "decay": 0.25
+    },
+    {
+      "ccy": "CAD",
+      "type": "GDP",
+      "eventName": "GDP Growth Annualized (Q3)",
+      "impact": "high",
+      "actual": 2.2,
+      "forecast": 1.5,
+      "previous": 4.1,
+      "date": "2026-11-30 13:30:00",
+      "daysAgo": 3,
+      "surpriseDiff": 0.7,
+      "impulseBase": 10.0,
+      "impulse": 2.5,
+      "decay": 0.25
     },
     {
       "ccy": "EUR",
@@ -176,41 +176,11 @@
       "forecast": 4.6,
       "previous": 6.1,
       "date": "2026-11-30 10:00:00",
-      "daysAgo": 2,
+      "daysAgo": 3,
       "surpriseDiff": 3.4,
       "impulseBase": 10.0,
-      "impulse": 5.0,
-      "decay": 0.5
-    },
-    {
-      "ccy": "EUR",
-      "type": "CPI_MOM",
-      "eventName": "Bavaria CPI MoM (Nov)",
-      "impact": "high",
-      "actual": -0.5,
-      "forecast": null,
-      "previous": 0.0,
-      "date": "2026-11-30 09:00:00",
-      "daysAgo": 2,
-      "surpriseDiff": -0.5,
-      "impulseBase": -10.0,
-      "impulse": -5.0,
-      "decay": 0.5
-    },
-    {
-      "ccy": "EUR",
-      "type": "CPI_YOY",
-      "eventName": "North Rhine Westphalia CPI YoY (Nov)",
-      "impact": "high",
-      "actual": 2.5,
-      "forecast": null,
-      "previous": 2.7,
-      "date": "2026-11-30 09:00:00",
-      "daysAgo": 2,
-      "surpriseDiff": -0.2,
-      "impulseBase": -3.33,
-      "impulse": -1.67,
-      "decay": 0.5
+      "impulse": 2.5,
+      "decay": 0.25
     },
     {
       "ccy": "EUR",
@@ -221,26 +191,26 @@
       "forecast": null,
       "previous": 0.1,
       "date": "2026-11-30 09:00:00",
-      "daysAgo": 2,
+      "daysAgo": 3,
       "surpriseDiff": -0.6,
       "impulseBase": -10.0,
-      "impulse": -5.0,
-      "decay": 0.5
+      "impulse": -2.5,
+      "decay": 0.25
     },
     {
       "ccy": "EUR",
-      "type": "CPI_MOM",
-      "eventName": "North Rhine Westphalia CPI MoM (Nov)",
+      "type": "CPI_YOY",
+      "eventName": "North Rhine Westphalia CPI YoY (Nov)",
       "impact": "high",
-      "actual": -0.5,
+      "actual": 2.5,
       "forecast": null,
-      "previous": -0.2,
+      "previous": 2.7,
       "date": "2026-11-30 09:00:00",
-      "daysAgo": 2,
-      "surpriseDiff": -0.3,
-      "impulseBase": -10.0,
-      "impulse": -5.0,
-      "decay": 0.5
+      "daysAgo": 3,
+      "surpriseDiff": -0.2,
+      "impulseBase": -3.33,
+      "impulse": -0.83,
+      "decay": 0.25
     },
     {
       "ccy": "EUR",
@@ -251,11 +221,26 @@
       "forecast": null,
       "previous": -0.3,
       "date": "2026-11-30 09:00:00",
-      "daysAgo": 2,
+      "daysAgo": 3,
       "surpriseDiff": -0.2,
       "impulseBase": -6.67,
-      "impulse": -3.33,
-      "decay": 0.5
+      "impulse": -1.67,
+      "decay": 0.25
+    },
+    {
+      "ccy": "EUR",
+      "type": "CPI_MOM",
+      "eventName": "North Rhine Westphalia CPI MoM (Nov)",
+      "impact": "high",
+      "actual": -0.5,
+      "forecast": null,
+      "previous": -0.2,
+      "date": "2026-11-30 09:00:00",
+      "daysAgo": 3,
+      "surpriseDiff": -0.3,
+      "impulseBase": -10.0,
+      "impulse": -2.5,
+      "decay": 0.25
     },
     {
       "ccy": "EUR",
@@ -266,11 +251,11 @@
       "forecast": null,
       "previous": 2.9,
       "date": "2026-11-30 09:00:00",
-      "daysAgo": 2,
+      "daysAgo": 3,
       "surpriseDiff": -0.4,
       "impulseBase": -6.67,
-      "impulse": -3.33,
-      "decay": 0.5
+      "impulse": -1.67,
+      "decay": 0.25
     },
     {
       "ccy": "EUR",
@@ -281,11 +266,26 @@
       "forecast": null,
       "previous": -0.1,
       "date": "2026-11-30 09:00:00",
-      "daysAgo": 2,
+      "daysAgo": 3,
       "surpriseDiff": -0.5,
       "impulseBase": -10.0,
-      "impulse": -5.0,
-      "decay": 0.5
+      "impulse": -2.5,
+      "decay": 0.25
+    },
+    {
+      "ccy": "EUR",
+      "type": "CPI_MOM",
+      "eventName": "Bavaria CPI MoM (Nov)",
+      "impact": "high",
+      "actual": -0.5,
+      "forecast": null,
+      "previous": 0.0,
+      "date": "2026-11-30 09:00:00",
+      "daysAgo": 3,
+      "surpriseDiff": -0.5,
+      "impulseBase": -10.0,
+      "impulse": -2.5,
+      "decay": 0.25
     },
     {
       "ccy": "EUR",
@@ -296,11 +296,11 @@
       "forecast": 1.6,
       "previous": -1.8,
       "date": "2026-11-30 07:00:00",
-      "daysAgo": 2,
+      "daysAgo": 3,
       "surpriseDiff": -1.1,
       "impulseBase": -10.0,
-      "impulse": -5.0,
-      "decay": 0.5
+      "impulse": -2.5,
+      "decay": 0.25
     },
     {
       "ccy": "EUR",
@@ -311,11 +311,11 @@
       "forecast": -1.2,
       "previous": -2.0,
       "date": "2026-11-30 07:00:00",
-      "daysAgo": 2,
+      "daysAgo": 3,
       "surpriseDiff": -0.9,
       "impulseBase": -10.0,
-      "impulse": -5.0,
-      "decay": 0.5
+      "impulse": -2.5,
+      "decay": 0.25
     }
   ]
 }
