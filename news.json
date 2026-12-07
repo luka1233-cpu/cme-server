@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T12:15:33.138567+00:00",
+  "generatedAt": "2026-12-07T19:57:03.859081+00:00",
   "daysBack": 7,
   "news": [
     {
@@ -48,18 +48,18 @@
       "decay": 0.25
     },
     {
-      "ccy": "CAD",
+      "ccy": "USD",
       "type": "EMPLOYMENT",
-      "eventName": "Employment Change (Nov)",
+      "eventName": "Nonfarm Payrolls Private (Nov)",
       "impact": "high",
-      "actual": 23.9,
-      "forecast": 20.0,
-      "previous": -4.7,
+      "actual": 6.0,
+      "forecast": 86.0,
+      "previous": 141.0,
       "date": "2026-12-04 13:30:00",
       "daysAgo": 3,
-      "surpriseDiff": 3.9,
-      "impulseBase": 0.65,
-      "impulse": 0.16,
+      "surpriseDiff": -80.0,
+      "impulseBase": -3.1,
+      "impulse": -0.78,
       "decay": 0.25
     },
     {
@@ -75,21 +75,6 @@
       "surpriseDiff": -0.4,
       "impulseBase": 10.0,
       "impulse": 2.5,
-      "decay": 0.25
-    },
-    {
-      "ccy": "USD",
-      "type": "EMPLOYMENT",
-      "eventName": "Non Farm Payrolls (Nov)",
-      "impact": "high",
-      "actual": -6.0,
-      "forecast": 90.0,
-      "previous": 144.0,
-      "date": "2026-12-04 13:30:00",
-      "daysAgo": 3,
-      "surpriseDiff": -96.0,
-      "impulseBase": -3.56,
-      "impulse": -0.89,
       "decay": 0.25
     },
     {
@@ -110,16 +95,31 @@
     {
       "ccy": "USD",
       "type": "EMPLOYMENT",
-      "eventName": "Nonfarm Payrolls Private (Nov)",
+      "eventName": "Non Farm Payrolls (Nov)",
       "impact": "high",
-      "actual": 6.0,
-      "forecast": 86.0,
-      "previous": 141.0,
+      "actual": -6.0,
+      "forecast": 90.0,
+      "previous": 144.0,
       "date": "2026-12-04 13:30:00",
       "daysAgo": 3,
-      "surpriseDiff": -80.0,
-      "impulseBase": -3.1,
-      "impulse": -0.78,
+      "surpriseDiff": -96.0,
+      "impulseBase": -3.56,
+      "impulse": -0.89,
+      "decay": 0.25
+    },
+    {
+      "ccy": "CAD",
+      "type": "EMPLOYMENT",
+      "eventName": "Employment Change (Nov)",
+      "impact": "high",
+      "actual": 23.9,
+      "forecast": 20.0,
+      "previous": -4.7,
+      "date": "2026-12-04 13:30:00",
+      "daysAgo": 3,
+      "surpriseDiff": 3.9,
+      "impulseBase": 0.65,
+      "impulse": 0.16,
       "decay": 0.25
     },
     {
@@ -127,14 +127,14 @@
       "type": "RETAIL_SALES",
       "eventName": "Retail Sales YoY (Oct)",
       "impact": "high",
-      "actual": 0.9,
-      "forecast": 1.9,
-      "previous": 1.5,
+      "actual": 0.1,
+      "forecast": 0.4,
+      "previous": 0.2,
       "date": "2026-12-04 10:00:00",
       "daysAgo": 3,
-      "surpriseDiff": -1.0,
-      "impulseBase": -10.0,
-      "impulse": -2.5,
+      "surpriseDiff": -0.3,
+      "impulseBase": -5.0,
+      "impulse": -1.25,
       "decay": 0.25
     },
     {
@@ -157,14 +157,14 @@
       "type": "RETAIL_SALES",
       "eventName": "Retail Sales YoY (Oct)",
       "impact": "high",
-      "actual": 0.1,
-      "forecast": 0.4,
-      "previous": 0.2,
+      "actual": 0.9,
+      "forecast": 1.9,
+      "previous": 1.5,
       "date": "2026-12-04 10:00:00",
       "daysAgo": 3,
-      "surpriseDiff": -0.3,
-      "impulseBase": -5.0,
-      "impulse": -1.25,
+      "surpriseDiff": -1.0,
+      "impulseBase": -10.0,
+      "impulse": -2.5,
       "decay": 0.25
     }
   ]
