@@ -4,8 +4,8 @@
   "build": "2026-07-12",
   "status": "complete",
   "date": "2026-12-09",
-  "datasetId": "2026-12-09T19:06:46.329018+00:00",
-  "generatedAt": "2026-12-09T19:08:05.666Z",
+  "datasetId": "2026-12-09T20:19:33.384228+00:00",
+  "generatedAt": "2026-12-09T20:21:04.734Z",
   "cotReportDate": "2026-12-01",
   "newsLoaded": true,
   "heatmapLoaded": true,
@@ -495,10 +495,10 @@
       "cotScore": -4,
       "tqScore": -1,
       "weeklyScore": -30,
-      "heatmapScore": 5,
+      "heatmapScore": -5,
       "newsScore": 0,
       "penalty": 0,
-      "finalScore": -30,
+      "finalScore": -40,
       "finalBias": "wbear",
       "conf": 85,
       "inputs": {
@@ -554,7 +554,7 @@
           "opposed": true,
           "gap": 14
         },
-        "heatmapPercent": 50,
+        "heatmapPercent": 49,
         "heatmapCoverage": 0.898,
         "newsImpulse": 0,
         "newsContrib": [],
@@ -567,10 +567,10 @@
         "cotDeltaScore": -5,
         "cotTqFactor": 0.75
       },
-      "score": -30,
+      "score": -40,
       "bias": "wbear",
       "coverage": 0.898,
-      "heatmap": 50,
+      "heatmap": 49,
       "cot_longPct": 34.2,
       "cot_deltaPct6w": -2,
       "cot_tq": 3
@@ -803,15 +803,31 @@
     "GBPCAD": {
       "base": "GBP",
       "quote": "CAD",
-      "finalScore": 69,
-      "spread": 69,
+      "finalScore": 79,
+      "spread": 79,
       "finalBias": "bull",
       "confidence": 90,
       "alignment": "Aligned",
       "quality": "good",
       "conflictCount": 0,
       "baseScore": 39,
-      "quoteScore": -30,
+      "quoteScore": -40,
+      "baseBias": "wbull",
+      "quoteBias": "wbear",
+      "outcome": null
+    },
+    "EURCAD": {
+      "base": "EUR",
+      "quote": "CAD",
+      "finalScore": 65,
+      "spread": 65,
+      "finalBias": "bull",
+      "confidence": 53,
+      "alignment": "Aligned",
+      "quality": "moderate",
+      "conflictCount": 2,
+      "baseScore": 25,
+      "quoteScore": -40,
       "baseBias": "wbull",
       "quoteBias": "wbear",
       "outcome": null
@@ -830,22 +846,6 @@
       "quoteScore": -17,
       "baseBias": "wbull",
       "quoteBias": "neut",
-      "outcome": null
-    },
-    "EURCAD": {
-      "base": "EUR",
-      "quote": "CAD",
-      "finalScore": 55,
-      "spread": 55,
-      "finalBias": "wbull",
-      "confidence": 53,
-      "alignment": "Aligned",
-      "quality": "moderate",
-      "conflictCount": 2,
-      "baseScore": 25,
-      "quoteScore": -30,
-      "baseBias": "wbull",
-      "quoteBias": "wbear",
       "outcome": null
     },
     "GBPJPY": {
@@ -878,6 +878,22 @@
       "quoteScore": -11,
       "baseBias": "wbull",
       "quoteBias": "neut",
+      "outcome": null
+    },
+    "NZDCAD": {
+      "base": "NZD",
+      "quote": "CAD",
+      "finalScore": 50,
+      "spread": 50,
+      "finalBias": "wbull",
+      "confidence": 75,
+      "alignment": "Aligned",
+      "quality": "watch",
+      "conflictCount": 1,
+      "baseScore": 10,
+      "quoteScore": -40,
+      "baseBias": "neut",
+      "quoteBias": "wbear",
       "outcome": null
     },
     "GBPCHF": {
@@ -944,22 +960,6 @@
       "quoteBias": "neut",
       "outcome": null
     },
-    "NZDCAD": {
-      "base": "NZD",
-      "quote": "CAD",
-      "finalScore": 40,
-      "spread": 40,
-      "finalBias": "wbull",
-      "confidence": 80,
-      "alignment": "Aligned",
-      "quality": "moderate",
-      "conflictCount": 0,
-      "baseScore": 10,
-      "quoteScore": -30,
-      "baseBias": "neut",
-      "quoteBias": "wbear",
-      "outcome": null
-    },
     "EURUSD": {
       "base": "EUR",
       "quote": "USD",
@@ -974,6 +974,38 @@
       "quoteScore": -11,
       "baseBias": "wbull",
       "quoteBias": "neut",
+      "outcome": null
+    },
+    "CADCHF": {
+      "base": "CAD",
+      "quote": "CHF",
+      "finalScore": -36,
+      "spread": -36,
+      "finalBias": "wbear",
+      "confidence": 78,
+      "alignment": "Opposed",
+      "quality": "watch",
+      "conflictCount": 1,
+      "baseScore": -40,
+      "quoteScore": -4,
+      "baseBias": "wbear",
+      "quoteBias": "neut",
+      "outcome": null
+    },
+    "USDCAD": {
+      "base": "USD",
+      "quote": "CAD",
+      "finalScore": 29,
+      "spread": 29,
+      "finalBias": "wbull",
+      "confidence": 30,
+      "alignment": "Opposed",
+      "quality": "watch",
+      "conflictCount": 2,
+      "baseScore": -11,
+      "quoteScore": -40,
+      "baseBias": "neut",
+      "quoteBias": "wbear",
       "outcome": null
     },
     "EURCHF": {
@@ -1024,22 +1056,6 @@
       "quoteBias": "neut",
       "outcome": null
     },
-    "CADCHF": {
-      "base": "CAD",
-      "quote": "CHF",
-      "finalScore": -26,
-      "spread": -26,
-      "finalBias": "wbear",
-      "confidence": 33,
-      "alignment": "Opposed",
-      "quality": "watch",
-      "conflictCount": 2,
-      "baseScore": -30,
-      "quoteScore": -4,
-      "baseBias": "wbear",
-      "quoteBias": "neut",
-      "outcome": null
-    },
     "NZDJPY": {
       "base": "NZD",
       "quote": "JPY",
@@ -1056,6 +1072,38 @@
       "quoteBias": "neut",
       "outcome": null
     },
+    "CADJPY": {
+      "base": "CAD",
+      "quote": "JPY",
+      "finalScore": -25,
+      "spread": -25,
+      "finalBias": "wbear",
+      "confidence": 30,
+      "alignment": "Opposed",
+      "quality": "watch",
+      "conflictCount": 2,
+      "baseScore": -40,
+      "quoteScore": -15,
+      "baseBias": "wbear",
+      "quoteBias": "neut",
+      "outcome": null
+    },
+    "AUDCAD": {
+      "base": "AUD",
+      "quote": "CAD",
+      "finalScore": 23,
+      "spread": 23,
+      "finalBias": "wbull",
+      "confidence": 55,
+      "alignment": "Opposed",
+      "quality": "watch",
+      "conflictCount": 1,
+      "baseScore": -17,
+      "quoteScore": -40,
+      "baseBias": "neut",
+      "quoteBias": "wbear",
+      "outcome": null
+    },
     "NZDUSD": {
       "base": "NZD",
       "quote": "USD",
@@ -1069,38 +1117,6 @@
       "baseScore": 10,
       "quoteScore": -11,
       "baseBias": "neut",
-      "quoteBias": "neut",
-      "outcome": null
-    },
-    "USDCAD": {
-      "base": "USD",
-      "quote": "CAD",
-      "finalScore": 19,
-      "spread": 19,
-      "finalBias": "noedge",
-      "confidence": 30,
-      "alignment": "Opposed",
-      "quality": "watch",
-      "conflictCount": 2,
-      "baseScore": -11,
-      "quoteScore": -30,
-      "baseBias": "neut",
-      "quoteBias": "wbear",
-      "outcome": null
-    },
-    "CADJPY": {
-      "base": "CAD",
-      "quote": "JPY",
-      "finalScore": -15,
-      "spread": -15,
-      "finalBias": "noedge",
-      "confidence": 30,
-      "alignment": "Opposed",
-      "quality": "watch",
-      "conflictCount": 2,
-      "baseScore": -30,
-      "quoteScore": -15,
-      "baseBias": "wbear",
       "quoteBias": "neut",
       "outcome": null
     },
@@ -1150,22 +1166,6 @@
       "quoteScore": -4,
       "baseBias": "neut",
       "quoteBias": "neut",
-      "outcome": null
-    },
-    "AUDCAD": {
-      "base": "AUD",
-      "quote": "CAD",
-      "finalScore": 13,
-      "spread": 13,
-      "finalBias": "noedge",
-      "confidence": 60,
-      "alignment": "Opposed",
-      "quality": "watch",
-      "conflictCount": 0,
-      "baseScore": -17,
-      "quoteScore": -30,
-      "baseBias": "neut",
-      "quoteBias": "wbear",
       "outcome": null
     },
     "AUDCHF": {
@@ -1354,9 +1354,9 @@
     "EUR": {
       "bias": "wbear",
       "heatmap": 35,
-      "macro_score": -30,
+      "macro_score": -29,
       "bull_count": 2,
-      "bear_count": 2,
+      "bear_count": 3,
       "coverage": 0.98,
       "categories": [
         {
@@ -1398,8 +1398,8 @@
         {
           "category": "RETAIL",
           "label": "Retail Sales",
-          "signal": "neutral",
-          "signal_value": 0.0
+          "signal": "bearish",
+          "signal_value": -0.16
         },
         {
           "category": "RATES",
@@ -1417,7 +1417,7 @@
           "category": "CONFIDENCE",
           "label": "Confidence / Sentiment",
           "signal": "neutral",
-          "signal_value": 0.029
+          "signal_value": -0.018
         }
       ]
     },
@@ -1633,8 +1633,8 @@
     },
     "CAD": {
       "bias": "neut",
-      "heatmap": 50,
-      "macro_score": 1,
+      "heatmap": 49,
+      "macro_score": -2,
       "bull_count": 4,
       "bear_count": 5,
       "coverage": 0.898,
@@ -1648,8 +1648,8 @@
         {
           "category": "CPI",
           "label": "Inflation",
-          "signal": "neutral",
-          "signal_value": 0.111
+          "signal": "bearish",
+          "signal_value": -0.481
         },
         {
           "category": "EMPLOYMENT",
@@ -1672,8 +1672,8 @@
         {
           "category": "RETAIL",
           "label": "Retail Sales",
-          "signal": "bearish",
-          "signal_value": -0.8
+          "signal": "neutral",
+          "signal_value": 0.0
         },
         {
           "category": "RATES",
@@ -1697,7 +1697,7 @@
           "category": "COMMODITY",
           "label": "Commodity",
           "signal": "bearish",
-          "signal_value": -0.459
+          "signal_value": -0.499
         }
       ]
     },
@@ -1824,6 +1824,6 @@
       ]
     }
   },
-  "fundamentalsGeneratedAt": "2026-12-09T19:06:46.329018+00:00",
+  "fundamentalsGeneratedAt": "2026-12-09T20:19:33.384228+00:00",
   "schemaVersion": 2
-}   
+}  
