@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T16:05:22.694992+00:00",
+  "generatedAt": "2026-12-09T17:14:23.866716+00:00",
   "source": "FMP Economic Calendar (auto)",
   "model": "V1 — category weighted, signal: -1/0/+1",
   "currencies": {
@@ -93,11 +93,11 @@
               "signal": "neutral",
               "signal_value": 0.0,
               "ind_weight": 0.7,
-              "actual": 3.8,
-              "forecast": 3.8,
-              "previous": 3.7,
+              "actual": 0.3,
+              "forecast": 0.3,
+              "previous": 0.5,
               "surprise_diff": 0.0,
-              "event_name": "PCE Price Index YoY (Oct)",
+              "event_name": "PCE Price Index MoM (Oct)",
               "release_date": "2026-11-25",
               "impact": "high",
               "score": 0
@@ -620,11 +620,11 @@
           "signal": "neutral",
           "signal_value": 0.0,
           "ind_weight": 0.7,
-          "actual": 3.8,
-          "forecast": 3.8,
-          "previous": 3.7,
+          "actual": 0.3,
+          "forecast": 0.3,
+          "previous": 0.5,
           "surprise_diff": 0.0,
-          "event_name": "PCE Price Index YoY (Oct)",
+          "event_name": "PCE Price Index MoM (Oct)",
           "release_date": "2026-11-25",
           "impact": "high",
           "score": 0
@@ -938,11 +938,11 @@
     "EUR": {
       "ccy": "EUR",
       "heatmap": 35,
-      "macro_score": -29,
+      "macro_score": -30,
       "bias": "wbear",
       "bull_count": 2,
-      "bear_count": 3,
-      "neutral_count": 5,
+      "bear_count": 2,
+      "neutral_count": 6,
       "model_coverage": 0.98,
       "categories": [
         {
@@ -1189,26 +1189,26 @@
           "category": "RETAIL",
           "label": "Retail Sales",
           "weight_orig": 0.07,
-          "weight_eff": 0.07,
-          "signal": "bearish",
-          "signal_value": -0.16,
-          "score": -16,
+          "weight_eff": 0.021,
+          "signal": "neutral",
+          "signal_value": 0.0,
+          "score": 0,
           "factors": [
             {
               "indicator": "RETAIL_SALES",
               "display_name": "Retail Sales",
               "tooltip": "Monthly retail sales change",
-              "signal": "bearish",
-              "signal_value": -0.16,
+              "signal": "neutral",
+              "signal_value": 0.0,
               "ind_weight": 1.0,
-              "actual": -0.2,
-              "forecast": 0.2,
-              "previous": 0.1,
-              "surprise_diff": -0.4,
+              "actual": 0.4,
+              "forecast": 0.4,
+              "previous": -0.7,
+              "surprise_diff": 0.0,
               "event_name": "Retail Sales MoM (Oct)",
               "release_date": "2026-12-04",
               "impact": "high",
-              "score": -16
+              "score": 0
             }
           ],
           "freshness": {
@@ -1303,24 +1303,24 @@
           "weight_orig": 0.03,
           "weight_eff": 0.009,
           "signal": "neutral",
-          "signal_value": -0.018,
-          "score": -2,
+          "signal_value": 0.029,
+          "score": 3,
           "factors": [
             {
               "indicator": "CONFIDENCE",
               "display_name": "Confidence",
               "tooltip": "Consumer or business confidence index",
-              "signal": "neutral",
-              "signal_value": 0.0,
+              "signal": "bullish",
+              "signal_value": 0.091,
               "ind_weight": 1.0,
-              "actual": 91.1,
-              "forecast": 91.5,
-              "previous": 91.7,
-              "surprise_diff": -0.4,
-              "event_name": "Business Confidence (Nov)",
+              "actual": 91.3,
+              "forecast": 90.8,
+              "previous": 90.3,
+              "surprise_diff": 0.5,
+              "event_name": "Consumer Confidence (Nov)",
               "release_date": "2026-11-30",
               "impact": "medium",
-              "score": 0
+              "score": 9
             },
             {
               "indicator": "SENTIMENT",
@@ -1329,11 +1329,11 @@
               "signal": "neutral",
               "signal_value": 0.0,
               "ind_weight": 0.9,
-              "actual": 89.4,
-              "forecast": 89.1,
-              "previous": 88.8,
-              "surprise_diff": 0.3,
-              "event_name": "Ifo Current Conditions (Nov)",
+              "actual": 91.9,
+              "forecast": 92.0,
+              "previous": 91.5,
+              "surprise_diff": -0.1,
+              "event_name": "Ifo Expectations (Nov)",
               "release_date": "2026-11-24",
               "impact": "medium",
               "score": 0
@@ -1358,7 +1358,7 @@
           "freshness": {
             "event_date": "2026-11-30",
             "age_days": 9,
-            "indicator": "Business Confidence (Nov)"
+            "indicator": "Consumer Confidence (Nov)"
           }
         }
       ],
@@ -1517,17 +1517,17 @@
           "indicator": "RETAIL_SALES",
           "display_name": "Retail Sales",
           "tooltip": "Monthly retail sales change",
-          "signal": "bearish",
-          "signal_value": -0.16,
+          "signal": "neutral",
+          "signal_value": 0.0,
           "ind_weight": 1.0,
-          "actual": -0.2,
-          "forecast": 0.2,
-          "previous": 0.1,
-          "surprise_diff": -0.4,
+          "actual": 0.4,
+          "forecast": 0.4,
+          "previous": -0.7,
+          "surprise_diff": 0.0,
           "event_name": "Retail Sales MoM (Oct)",
           "release_date": "2026-12-04",
           "impact": "high",
-          "score": -16
+          "score": 0
         },
         "INTEREST_RATE": {
           "indicator": "INTEREST_RATE",
@@ -1581,17 +1581,17 @@
           "indicator": "CONFIDENCE",
           "display_name": "Confidence",
           "tooltip": "Consumer or business confidence index",
-          "signal": "neutral",
-          "signal_value": 0.0,
+          "signal": "bullish",
+          "signal_value": 0.091,
           "ind_weight": 1.0,
-          "actual": 91.1,
-          "forecast": 91.5,
-          "previous": 91.7,
-          "surprise_diff": -0.4,
-          "event_name": "Business Confidence (Nov)",
+          "actual": 91.3,
+          "forecast": 90.8,
+          "previous": 90.3,
+          "surprise_diff": 0.5,
+          "event_name": "Consumer Confidence (Nov)",
           "release_date": "2026-11-30",
           "impact": "medium",
-          "score": 0
+          "score": 9
         },
         "SENTIMENT": {
           "indicator": "SENTIMENT",
@@ -1600,11 +1600,11 @@
           "signal": "neutral",
           "signal_value": 0.0,
           "ind_weight": 0.9,
-          "actual": 89.4,
-          "forecast": 89.1,
-          "previous": 88.8,
-          "surprise_diff": 0.3,
-          "event_name": "Ifo Current Conditions (Nov)",
+          "actual": 91.9,
+          "forecast": 92.0,
+          "previous": 91.5,
+          "surprise_diff": -0.1,
+          "event_name": "Ifo Expectations (Nov)",
           "release_date": "2026-11-24",
           "impact": "medium",
           "score": 0
@@ -1630,11 +1630,11 @@
     "GBP": {
       "ccy": "GBP",
       "heatmap": 65,
-      "macro_score": 30,
+      "macro_score": 31,
       "bias": "bull",
-      "bull_count": 4,
+      "bull_count": 5,
       "bear_count": 1,
-      "neutral_count": 6,
+      "neutral_count": 5,
       "model_coverage": 1.0,
       "categories": [
         {
@@ -1701,11 +1701,11 @@
               "signal": "neutral",
               "signal_value": 0.0,
               "ind_weight": 0.8,
-              "actual": 0.3,
-              "forecast": 0.3,
-              "previous": 0.2,
+              "actual": 2.8,
+              "forecast": 2.8,
+              "previous": 2.8,
               "surprise_diff": 0.0,
-              "event_name": "Core Inflation Rate MoM (Oct)",
+              "event_name": "Core Inflation Rate YoY (Oct)",
               "release_date": "2026-11-18",
               "impact": "high",
               "score": 0
@@ -1769,32 +1769,32 @@
           "category": "GROWTH",
           "label": "Growth / Investment",
           "weight_orig": 0.1,
-          "weight_eff": 0.03,
-          "signal": "neutral",
-          "signal_value": 0.087,
-          "score": 9,
+          "weight_eff": 0.1,
+          "signal": "bullish",
+          "signal_value": 0.261,
+          "score": 26,
           "factors": [
             {
               "indicator": "INDUSTRIAL_PROD",
               "display_name": "Industrial Prod.",
               "tooltip": "Industrial production output",
               "signal": "bullish",
-              "signal_value": 0.087,
+              "signal_value": 0.261,
               "ind_weight": 1.0,
-              "actual": 3.1,
-              "forecast": 2.9,
-              "previous": 1.1,
-              "surprise_diff": 0.2,
-              "event_name": "Industrial Production YoY (Sep)",
+              "actual": 0.3,
+              "forecast": -0.3,
+              "previous": 0.7,
+              "surprise_diff": 0.6,
+              "event_name": "Industrial Production MoM (Sep)",
               "release_date": "2026-11-12",
               "impact": "medium",
-              "score": 9
+              "score": 26
             }
           ],
           "freshness": {
             "event_date": "2026-11-12",
             "age_days": 27,
-            "indicator": "Industrial Production YoY (Sep)"
+            "indicator": "Industrial Production MoM (Sep)"
           }
         },
         {
@@ -1929,7 +1929,7 @@
               "forecast": 4.0,
               "previous": 3.75,
               "surprise_diff": 0.0,
-              "event_name": "BoE Interest Rate Decision",
+              "event_name": "Interest Rate Decision (Nov)",
               "release_date": "2026-11-05",
               "impact": "high",
               "score": 100
@@ -1941,11 +1941,11 @@
               "signal": "bearish",
               "signal_value": -0.333,
               "ind_weight": 0.6,
-              "actual": 3.6,
-              "forecast": 3.7,
-              "previous": 3.8,
+              "actual": 3.5,
+              "forecast": 3.6,
+              "previous": 3.7,
               "surprise_diff": -0.1,
-              "event_name": "Average Earnings incl. Bonus (Sep)",
+              "event_name": "Average Earnings excl. Bonus (Sep)",
               "release_date": "2026-11-17",
               "impact": "medium",
               "score": -33
@@ -1954,7 +1954,7 @@
           "freshness": {
             "event_date": "2026-11-05",
             "age_days": 34,
-            "indicator": "BoE Interest Rate Decision"
+            "indicator": "Interest Rate Decision (Nov)"
           }
         },
         {
@@ -2132,11 +2132,11 @@
           "signal": "neutral",
           "signal_value": 0.0,
           "ind_weight": 0.8,
-          "actual": 0.3,
-          "forecast": 0.3,
-          "previous": 0.2,
+          "actual": 2.8,
+          "forecast": 2.8,
+          "previous": 2.8,
           "surprise_diff": 0.0,
-          "event_name": "Core Inflation Rate MoM (Oct)",
+          "event_name": "Core Inflation Rate YoY (Oct)",
           "release_date": "2026-11-18",
           "impact": "high",
           "score": 0
@@ -2178,16 +2178,16 @@
           "display_name": "Industrial Prod.",
           "tooltip": "Industrial production output",
           "signal": "bullish",
-          "signal_value": 0.087,
+          "signal_value": 0.261,
           "ind_weight": 1.0,
-          "actual": 3.1,
-          "forecast": 2.9,
-          "previous": 1.1,
-          "surprise_diff": 0.2,
-          "event_name": "Industrial Production YoY (Sep)",
+          "actual": 0.3,
+          "forecast": -0.3,
+          "previous": 0.7,
+          "surprise_diff": 0.6,
+          "event_name": "Industrial Production MoM (Sep)",
           "release_date": "2026-11-12",
           "impact": "medium",
-          "score": 9
+          "score": 26
         },
         "PMI_MFG": {
           "indicator": "PMI_MFG",
@@ -2264,7 +2264,7 @@
           "forecast": 4.0,
           "previous": 3.75,
           "surprise_diff": 0.0,
-          "event_name": "BoE Interest Rate Decision",
+          "event_name": "Interest Rate Decision (Nov)",
           "release_date": "2026-11-05",
           "impact": "high",
           "score": 100
@@ -2276,11 +2276,11 @@
           "signal": "bearish",
           "signal_value": -0.333,
           "ind_weight": 0.6,
-          "actual": 3.6,
-          "forecast": 3.7,
-          "previous": 3.8,
+          "actual": 3.5,
+          "forecast": 3.6,
+          "previous": 3.7,
           "surprise_diff": -0.1,
-          "event_name": "Average Earnings incl. Bonus (Sep)",
+          "event_name": "Average Earnings excl. Bonus (Sep)",
           "release_date": "2026-11-17",
           "impact": "medium",
           "score": -33
@@ -2369,8 +2369,8 @@
     },
     "JPY": {
       "ccy": "JPY",
-      "heatmap": 40,
-      "macro_score": -20,
+      "heatmap": 39,
+      "macro_score": -23,
       "bias": "wbear",
       "bull_count": 4,
       "bear_count": 2,
@@ -2495,30 +2495,30 @@
           "weight_orig": 0.1,
           "weight_eff": 0.1,
           "signal": "bearish",
-          "signal_value": -0.826,
-          "score": -83,
+          "signal_value": -1.0,
+          "score": -100,
           "factors": [
             {
               "indicator": "INDUSTRIAL_PROD",
               "display_name": "Industrial Prod.",
               "tooltip": "Industrial production output",
               "signal": "bearish",
-              "signal_value": -0.826,
+              "signal_value": -1.0,
               "ind_weight": 1.0,
-              "actual": -1.1,
-              "forecast": null,
-              "previous": 0.8,
-              "surprise_diff": -1.9,
-              "event_name": "Industrial Production Forecast 2m Ahead MoM (Dec)",
+              "actual": -1.6,
+              "forecast": 2.2,
+              "previous": 2.0,
+              "surprise_diff": -3.8,
+              "event_name": "Industrial Production MoM (Oct)",
               "release_date": "2026-11-29",
               "impact": "medium",
-              "score": -83
+              "score": -100
             }
           ],
           "freshness": {
             "event_date": "2026-11-29",
             "age_days": 10,
-            "indicator": "Industrial Production Forecast 2m Ahead MoM (Dec)"
+            "indicator": "Industrial Production MoM (Oct)"
           }
         },
         {
@@ -2838,16 +2838,16 @@
           "display_name": "Industrial Prod.",
           "tooltip": "Industrial production output",
           "signal": "bearish",
-          "signal_value": -0.826,
+          "signal_value": -1.0,
           "ind_weight": 1.0,
-          "actual": -1.1,
-          "forecast": null,
-          "previous": 0.8,
-          "surprise_diff": -1.9,
-          "event_name": "Industrial Production Forecast 2m Ahead MoM (Dec)",
+          "actual": -1.6,
+          "forecast": 2.2,
+          "previous": 2.0,
+          "surprise_diff": -3.8,
+          "event_name": "Industrial Production MoM (Oct)",
           "release_date": "2026-11-29",
           "impact": "medium",
-          "score": -83
+          "score": -100
         },
         "PMI_MFG": {
           "indicator": "PMI_MFG",
@@ -3217,7 +3217,7 @@
               "forecast": null,
               "previous": 0.0,
               "surprise_diff": 0.0,
-              "event_name": "Interest Rate Decision (Q3)",
+              "event_name": "SNB Interest Rate Decision",
               "release_date": "2026-09-24",
               "impact": "high",
               "score": 0
@@ -3226,7 +3226,7 @@
           "freshness": {
             "event_date": "2026-09-24",
             "age_days": 76,
-            "indicator": "Interest Rate Decision (Q3)"
+            "indicator": "SNB Interest Rate Decision"
           }
         },
         {
@@ -3440,7 +3440,7 @@
           "forecast": null,
           "previous": 0.0,
           "surprise_diff": 0.0,
-          "event_name": "Interest Rate Decision (Q3)",
+          "event_name": "SNB Interest Rate Decision",
           "release_date": "2026-09-24",
           "impact": "high",
           "score": 0
@@ -3513,12 +3513,12 @@
     },
     "CAD": {
       "ccy": "CAD",
-      "heatmap": 49,
-      "macro_score": -2,
+      "heatmap": 53,
+      "macro_score": 6,
       "bias": "neut",
       "bull_count": 4,
-      "bear_count": 5,
-      "neutral_count": 1,
+      "bear_count": 4,
+      "neutral_count": 2,
       "model_coverage": 0.898,
       "categories": [
         {
@@ -3557,10 +3557,10 @@
           "category": "CPI",
           "label": "Inflation",
           "weight_orig": 0.128,
-          "weight_eff": 0.128,
-          "signal": "bearish",
-          "signal_value": -0.481,
-          "score": -48,
+          "weight_eff": 0.038,
+          "signal": "neutral",
+          "signal_value": 0.111,
+          "score": 11,
           "factors": [
             {
               "indicator": "CPI",
@@ -3582,17 +3582,17 @@
               "indicator": "CORE_CPI",
               "display_name": "Core CPI",
               "tooltip": "CPI excluding food and energy",
-              "signal": "bearish",
-              "signal_value": -0.667,
+              "signal": "bullish",
+              "signal_value": 0.667,
               "ind_weight": 0.8,
-              "actual": 2.0,
-              "forecast": 2.2,
-              "previous": 2.2,
-              "surprise_diff": -0.2,
-              "event_name": "Core Inflation Rate YoY (Oct)",
+              "actual": 0.4,
+              "forecast": 0.2,
+              "previous": 0.0,
+              "surprise_diff": 0.2,
+              "event_name": "Core Inflation Rate MoM (Oct)",
               "release_date": "2026-11-16",
               "impact": "high",
-              "score": -67
+              "score": 67
             }
           ],
           "freshness": {
@@ -3863,24 +3863,24 @@
           "weight_orig": 0.15,
           "weight_eff": 0.15,
           "signal": "bearish",
-          "signal_value": -0.47,
-          "score": -47,
+          "signal_value": -0.493,
+          "score": -49,
           "factors": [
             {
               "indicator": "WTI_TREND",
               "display_name": "WTI Trend",
               "tooltip": "WTI Crude Oil 20-day rate of change — CAD proxy",
               "signal": "bearish",
-              "signal_value": -0.47,
+              "signal_value": -0.493,
               "ind_weight": 0.75,
-              "actual": 82.3,
+              "actual": 82.09,
               "forecast": null,
               "previous": 86.53,
-              "surprise_diff": -4.89,
+              "surprise_diff": -5.13,
               "event_name": "WTI Crude Oil 20D ROC",
               "release_date": "2026-12-09",
               "impact": "high",
-              "score": -47
+              "score": -49
             }
           ],
           "freshness": {
@@ -3933,17 +3933,17 @@
           "indicator": "CORE_CPI",
           "display_name": "Core CPI",
           "tooltip": "CPI excluding food and energy",
-          "signal": "bearish",
-          "signal_value": -0.667,
+          "signal": "bullish",
+          "signal_value": 0.667,
           "ind_weight": 0.8,
-          "actual": 2.0,
-          "forecast": 2.2,
-          "previous": 2.2,
-          "surprise_diff": -0.2,
-          "event_name": "Core Inflation Rate YoY (Oct)",
+          "actual": 0.4,
+          "forecast": 0.2,
+          "previous": 0.0,
+          "surprise_diff": 0.2,
+          "event_name": "Core Inflation Rate MoM (Oct)",
           "release_date": "2026-11-16",
           "impact": "high",
-          "score": -67
+          "score": 67
         },
         "EMPLOYMENT": {
           "indicator": "EMPLOYMENT",
@@ -4094,16 +4094,16 @@
           "display_name": "WTI Trend",
           "tooltip": "WTI Crude Oil 20-day rate of change — CAD proxy",
           "signal": "bearish",
-          "signal_value": -0.47,
+          "signal_value": -0.493,
           "ind_weight": 0.75,
-          "actual": 82.3,
+          "actual": 82.09,
           "forecast": null,
           "previous": 86.53,
-          "surprise_diff": -4.89,
+          "surprise_diff": -5.13,
           "event_name": "WTI Crude Oil 20D ROC",
           "release_date": "2026-12-09",
           "impact": "high",
-          "score": -47
+          "score": -49
         }
       }
     },
@@ -4937,10 +4937,10 @@
               "signal": "bearish",
               "signal_value": -0.333,
               "ind_weight": 0.75,
-              "actual": 16.75,
+              "actual": 16.69,
               "forecast": null,
               "previous": 17.82,
-              "surprise_diff": -6.0,
+              "surprise_diff": -6.34,
               "event_name": "Dairy Futures 20D ROC (DC=F)",
               "release_date": "2026-12-09",
               "impact": "high",
@@ -5112,10 +5112,10 @@
           "signal": "bearish",
           "signal_value": -0.333,
           "ind_weight": 0.75,
-          "actual": 16.75,
+          "actual": 16.69,
           "forecast": null,
           "previous": 17.82,
-          "surprise_diff": -6.0,
+          "surprise_diff": -6.34,
           "event_name": "Dairy Futures 20D ROC (DC=F)",
           "release_date": "2026-12-09",
           "impact": "high",
